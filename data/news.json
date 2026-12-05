@@ -75,79 +75,85 @@
   ],
   "tech": [
     {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "pubDate": "2026-12-05T06:44:19+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "pubDate": "2026-12-05T06:29:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pipedream Cybersecurity Incident",
+      "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "pubDate": "2026-12-05T05:43:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "pubDate": "2026-12-05T05:29:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
+      "pubDate": "2026-12-05T04:52:49+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "pubDate": "2026-12-05T04:34:53+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+      "pubDate": "2026-12-05T02:33:21+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "pubDate": "2026-12-05T01:56:13+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "pubDate": "2026-12-05T01:48:41+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "pubDate": "2026-12-05T01:02:50+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "pubDate": "2026-12-05T00:32:42+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "pubDate": "2026-12-04T22:28:51+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "pubDate": "2026-12-04T22:12:40+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Post-Quantum GitHub SSH",
-      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "pubDate": "2026-12-04T21:29:43+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "pubDate": "2026-12-04T21:25:29+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "link": "https://offlaneai.com/",
-      "pubDate": "2026-12-04T20:58:12+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "link": "https://artificialanalysis.ai/models/minimax-m4",
-      "pubDate": "2026-12-04T20:35:27+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "pubDate": "2026-12-04T19:33:25+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Measuring model capabilities for pacing the frontier",
-      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "pubDate": "2026-12-04T19:32:35+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Rust (game) is being rewritten in C#",
-      "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-      "pubDate": "2026-12-04T18:57:46+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-      "pubDate": "2026-12-04T18:28:08+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
-      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "pubDate": "2026-12-04T18:12:51+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "pubDate": "2026-12-04T18:03:19+00:00",
-      "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "pubDate": "2026-12-05T01:29:08+00:00",
+      "source": "TechCrunch"
+    },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -213,88 +219,82 @@
       "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%BE%8E%E6%B3%95%E5%AE%98%E6%89%B9%E5%87%86%E8%82%AF%E5%B0%BC%E8%BF%AA%E4%B8%AD%E5%BF%83%E5%85%B3%E9%97%AD%E7%BF%BB%E4%BF%AE%E4%B8%A4%E5%B9%B4",
       "pubDate": "2026-12-04T20:43:43+00:00",
       "source": "RFI经济"
-    },
-    {
-      "title": "中国：从工业霸主到军事霸主",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B8%AD%E5%9B%BD-%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB",
-      "pubDate": "2026-12-04T20:38:55+00:00",
-      "source": "RFI经济"
     }
   ],
   "trending": [
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "pubDate": "2026-12-05T00:14:47+00:00",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "pubDate": "2026-12-05T06:44:19+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "pubDate": "2026-12-05T06:29:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pipedream Cybersecurity Incident",
+      "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "pubDate": "2026-12-05T05:43:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "pubDate": "2026-12-05T05:29:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
+      "pubDate": "2026-12-05T04:52:49+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "pubDate": "2026-12-05T04:34:53+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+      "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+      "pubDate": "2026-12-05T02:33:21+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "pubDate": "2026-12-05T01:56:13+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "link": "https://tinybrowser.ericc.ch/",
+      "pubDate": "2026-12-05T01:48:41+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "pubDate": "2026-12-05T01:29:08+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "在中国，智能手机已成消费者购买美妆产品的第一家“商店”",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261205-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%B7%B2%E6%88%90%E6%B6%88%E8%B4%B9%E8%80%85%E8%B4%AD%E4%B9%B0%E7%BE%8E%E5%A6%86%E4%BA%A7%E5%93%81%E7%9A%84%E7%AC%AC%E4%B8%80%E5%AE%B6-%E5%95%86%E5%BA%97",
-      "pubDate": "2026-12-05T00:00:31+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "pubDate": "2026-12-04T22:28:51+00:00",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "pubDate": "2026-12-05T01:02:50+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "pubDate": "2026-12-04T22:22:13+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-      "pubDate": "2026-12-04T22:12:40+00:00",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "pubDate": "2026-12-05T00:32:42+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "pubDate": "2026-12-04T22:07:35+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "特朗普出席台积电亚利桑那州工厂五期动工仪式，黄仁勋最终或不会现身",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261204-%E7%89%B9%E6%9C%97%E6%99%AE%E5%87%BA%E5%B8%AD%E5%8F%B0%E7%A7%AF%E7%94%B5%E4%BA%9A%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E%E5%B7%A5%E5%8E%82%E4%BA%94%E6%9C%9F%E5%8A%A8%E5%B7%A5%E4%BB%AA%E5%BC%8F%EF%BC%8C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%9C%80%E7%BB%88%E6%88%96%E4%B8%8D%E4%BC%9A%E7%8E%B0%E8%BA%AB",
-      "pubDate": "2026-12-04T21:37:59+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Post-Quantum GitHub SSH",
-      "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "pubDate": "2026-12-04T21:29:43+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I just heard from a reliable source that ECC P-256 was broken",
-      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "pubDate": "2026-12-04T21:25:29+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "pubDate": "2026-12-04T21:02:42+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "link": "https://offlaneai.com/",
-      "pubDate": "2026-12-04T20:58:12+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "特朗普：英伟达完全依赖黄仁勋",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261204-%E7%89%B9%E6%9C%97%E6%99%AE-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%AE%8C%E5%85%A8%E4%BE%9D%E8%B5%96%E9%BB%84%E4%BB%81%E5%8B%8B",
-      "pubDate": "2026-12-04T20:57:10+00:00",
-      "source": "法国国际广播电台"
     }
   ],
-  "generatedAt": "2026-12-05T00:18:53.913594+00:00",
+  "generatedAt": "2026-12-05T08:34:45.244508+00:00",
   "sourceCount": 4
 }
