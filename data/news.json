@@ -1,6 +1,24 @@
 {
   "world": [
     {
+      "title": "美太平洋司令称中国首次测试太空武器 指2027来临关键是中方有多自信",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%8F%B8%E4%BB%A4%E8%AF%81%E5%AE%9E%E4%B8%AD%E6%96%B9%E9%A6%96%E6%AC%A1%E6%B5%8B%E8%AF%95%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E6%8C%872027%E6%9D%A5%E4%B8%B4%E5%85%B3%E9%94%AE%E6%98%AF%E4%B8%AD%E6%96%B9%E6%9C%89%E5%A4%9A%E8%87%AA%E4%BF%A1",
+      "pubDate": "2026-12-06T10:28:16+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "美国通胀压力持续，美联储或于下周再次加息",
+      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261206-%E7%BE%8E%E5%9B%BD%E9%80%9A%E8%83%80%E5%8E%8B%E5%8A%9B%E6%8C%81%E7%BB%AD%EF%BC%8C%E7%BE%8E%E8%81%94%E5%82%A8%E6%88%96%E4%BA%8E%E4%B8%8B%E5%91%A8%E5%86%8D%E6%AC%A1%E5%8A%A0%E6%81%AF",
+      "pubDate": "2026-12-06T09:18:15+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "美国国防部长在日本修改安保三文件之前向日本施压要求增加防卫费",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%9C%A8%E6%97%A5%E6%9C%AC%E4%BF%AE%E6%94%B9%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E4%B9%8B%E5%89%8D%E5%90%91%E6%97%A5%E6%9C%AC%E6%96%BD%E5%8E%8B%E8%A6%81%E6%B1%82%E5%A2%9E%E5%8A%A0%E9%98%B2%E5%8D%AB%E8%B4%B9",
+      "pubDate": "2026-12-06T08:59:28+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑",
       "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
       "pubDate": "2026-12-05T20:53:41+00:00",
@@ -53,27 +71,39 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
       "pubDate": "2026-12-05T18:38:23+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93",
-      "pubDate": "2026-12-05T18:22:16+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "欧委会将推出限制含关键原材料废金属出口等措施 减少对华依赖",
-      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261205-%E6%AC%A7%E7%9B%9F%E5%B0%86%E6%8E%A8%E5%87%BA%E9%99%90%E5%88%B6%E5%90%AB%E5%85%B3%E9%94%AE%E5%8E%9F%E6%9D%90%E6%96%99%E5%BA%9F%E9%87%91%E5%B1%9E%E5%87%BA%E5%8F%A3%E7%AD%89%E6%8E%AA%E6%96%BD-%E5%87%8F%E5%B0%91%E5%AF%B9%E5%8D%8E%E4%BE%9D%E8%B5%96",
-      "pubDate": "2026-12-05T17:54:17+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "巴政府称俾路支省采矿项目遇袭事件已致8人死亡，包括3名外籍人士",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261205-%E5%B7%B4%E6%94%BF%E5%BA%9C%E7%A7%B0%E4%BF%BE%E8%B7%AF%E6%94%AF%E7%9C%81%E9%87%87%E7%9F%BF%E9%A1%B9%E7%9B%AE%E9%81%87%E8%A2%AD%E4%BA%8B%E4%BB%B6%E5%B7%B2%E8%87%B48%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E5%8C%85%E6%8B%AC3%E5%90%8D%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB",
-      "pubDate": "2026-12-05T17:25:17+00:00",
-      "source": "法国国际广播电台"
     }
   ],
   "tech": [
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "pubDate": "2026-12-06T12:32:50+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "pubDate": "2026-12-06T07:53:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "pubDate": "2026-12-06T06:49:14+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "pubDate": "2026-12-06T06:12:48+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "pubDate": "2026-12-06T05:37:18+00:00",
+      "source": "Hacker News"
+    },
     {
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
@@ -81,21 +111,9 @@
       "source": "Hacker News"
     },
     {
-      "title": "Practical Quantum Safe Bitcoin",
-      "link": "https://github.com/EspressoSystems/PQSB",
-      "pubDate": "2026-12-06T03:01:19+00:00",
-      "source": "Hacker News"
-    },
-    {
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "pubDate": "2026-12-06T02:30:00+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "pubDate": "2026-12-06T02:29:31+00:00",
       "source": "Hacker News"
     },
     {
@@ -127,27 +145,27 @@
       "link": "https://ghollbeck.github.io/claude-coke-blog/",
       "pubDate": "2026-12-06T00:06:27+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Secret Elliptic Curveballs",
-      "link": "https://www.netmeister.org/blog/curveballs.html",
-      "pubDate": "2026-12-05T23:29:00+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "pubDate": "2026-12-05T23:13:03+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "pubDate": "2026-12-05T22:28:18+00:00",
-      "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "美太平洋司令称中国首次测试太空武器 指2027来临关键是中方有多自信",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%8F%B8%E4%BB%A4%E8%AF%81%E5%AE%9E%E4%B8%AD%E6%96%B9%E9%A6%96%E6%AC%A1%E6%B5%8B%E8%AF%95%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E6%8C%872027%E6%9D%A5%E4%B8%B4%E5%85%B3%E9%94%AE%E6%98%AF%E4%B8%AD%E6%96%B9%E6%9C%89%E5%A4%9A%E8%87%AA%E4%BF%A1",
+      "pubDate": "2026-12-06T10:28:16+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "美国通胀压力持续，美联储或于下周再次加息",
+      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261206-%E7%BE%8E%E5%9B%BD%E9%80%9A%E8%83%80%E5%8E%8B%E5%8A%9B%E6%8C%81%E7%BB%AD%EF%BC%8C%E7%BE%8E%E8%81%94%E5%82%A8%E6%88%96%E4%BA%8E%E4%B8%8B%E5%91%A8%E5%86%8D%E6%AC%A1%E5%8A%A0%E6%81%AF",
+      "pubDate": "2026-12-06T09:18:15+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "美国国防部长在日本修改安保三文件之前向日本施压要求增加防卫费",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%9C%A8%E6%97%A5%E6%9C%AC%E4%BF%AE%E6%94%B9%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E4%B9%8B%E5%89%8D%E5%90%91%E6%97%A5%E6%9C%AC%E6%96%BD%E5%8E%8B%E8%A6%81%E6%B1%82%E5%A2%9E%E5%8A%A0%E9%98%B2%E5%8D%AB%E8%B4%B9",
+      "pubDate": "2026-12-06T08:59:28+00:00",
+      "source": "RFI经济"
+    },
     {
       "title": "胡德堡基地枪击案罪犯哈桑已于12月5日被执行死刑",
       "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E8%83%A1%E5%BE%B7%E5%A0%A1%E5%9F%BA%E5%9C%B0%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%AA%E7%8A%AF%E5%93%88%E6%A1%91%E5%B7%B2%E4%BA%8E12%E6%9C%885%E6%97%A5%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
@@ -201,27 +219,57 @@
       "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261205-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E8%AE%BF%E9%97%AE%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E5%92%8C%E4%B8%AD%E5%9B%BD",
       "pubDate": "2026-12-05T18:59:42+00:00",
       "source": "RFI经济"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "pubDate": "2026-12-05T18:51:03+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "中国高速公路隧道火灾致26人死亡",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261205-%E4%B8%AD%E5%9B%BD%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E8%87%B426%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-      "pubDate": "2026-12-05T18:38:23+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "黄仁勋国会宣誓作证逾260次称“不记得”或“不知道”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261205-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%9B%BD%E4%BC%9A%E5%AE%A3%E8%AA%93%E4%BD%9C%E8%AF%81%E9%80%BE260%E6%AC%A1%E7%A7%B0-%E4%B8%8D%E8%AE%B0%E5%BE%97-%E6%88%96-%E4%B8%8D%E7%9F%A5%E9%81%93",
-      "pubDate": "2026-12-05T18:22:16+00:00",
-      "source": "RFI经济"
     }
   ],
   "trending": [
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "pubDate": "2026-12-06T12:32:50+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "美太平洋司令称中国首次测试太空武器 指2027来临关键是中方有多自信",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%8F%B8%E4%BB%A4%E8%AF%81%E5%AE%9E%E4%B8%AD%E6%96%B9%E9%A6%96%E6%AC%A1%E6%B5%8B%E8%AF%95%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8-%E6%8C%872027%E6%9D%A5%E4%B8%B4%E5%85%B3%E9%94%AE%E6%98%AF%E4%B8%AD%E6%96%B9%E6%9C%89%E5%A4%9A%E8%87%AA%E4%BF%A1",
+      "pubDate": "2026-12-06T10:28:16+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "美国通胀压力持续，美联储或于下周再次加息",
+      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261206-%E7%BE%8E%E5%9B%BD%E9%80%9A%E8%83%80%E5%8E%8B%E5%8A%9B%E6%8C%81%E7%BB%AD%EF%BC%8C%E7%BE%8E%E8%81%94%E5%82%A8%E6%88%96%E4%BA%8E%E4%B8%8B%E5%91%A8%E5%86%8D%E6%AC%A1%E5%8A%A0%E6%81%AF",
+      "pubDate": "2026-12-06T09:18:15+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "美国国防部长在日本修改安保三文件之前向日本施压要求增加防卫费",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261206-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%9C%A8%E6%97%A5%E6%9C%AC%E4%BF%AE%E6%94%B9%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%E4%B9%8B%E5%89%8D%E5%90%91%E6%97%A5%E6%9C%AC%E6%96%BD%E5%8E%8B%E8%A6%81%E6%B1%82%E5%A2%9E%E5%8A%A0%E9%98%B2%E5%8D%AB%E8%B4%B9",
+      "pubDate": "2026-12-06T08:59:28+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "pubDate": "2026-12-06T07:53:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "pubDate": "2026-12-06T06:49:14+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "link": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "pubDate": "2026-12-06T06:12:48+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "pubDate": "2026-12-06T05:37:18+00:00",
+      "source": "Hacker News"
+    },
     {
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
@@ -229,21 +277,9 @@
       "source": "Hacker News"
     },
     {
-      "title": "Practical Quantum Safe Bitcoin",
-      "link": "https://github.com/EspressoSystems/PQSB",
-      "pubDate": "2026-12-06T03:01:19+00:00",
-      "source": "Hacker News"
-    },
-    {
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "pubDate": "2026-12-06T02:30:00+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-      "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-      "pubDate": "2026-12-06T02:29:31+00:00",
       "source": "Hacker News"
     },
     {
@@ -257,44 +293,8 @@
       "link": "https://viva.pressbooks.pub/openmusictheory/",
       "pubDate": "2026-12-06T02:03:12+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "link": "https://github.com/ActionRetro/nugget-linux",
-      "pubDate": "2026-12-06T00:37:45+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "pubDate": "2026-12-06T00:06:28+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "link": "https://ghollbeck.github.io/claude-coke-blog/",
-      "pubDate": "2026-12-06T00:06:27+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Secret Elliptic Curveballs",
-      "link": "https://www.netmeister.org/blog/curveballs.html",
-      "pubDate": "2026-12-05T23:29:00+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "pubDate": "2026-12-05T23:13:03+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "“I know better than you”: Evaluating silent instruction overrides",
-      "link": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "pubDate": "2026-12-05T22:28:18+00:00",
-      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-06T04:32:32.079642+00:00",
+  "generatedAt": "2026-12-06T14:01:35.849023+00:00",
   "sourceCount": 4
 }
