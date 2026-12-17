@@ -75,39 +75,51 @@
   ],
   "tech": [
     {
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "pubDate": "2026-12-17T19:02:31+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "pubDate": "2026-12-17T18:33:57+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: How should I securely shred documents now?",
+      "link": "https://news.ycombinator.com/item?id=50939678",
+      "pubDate": "2026-12-17T17:58:11+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "pubDate": "2026-12-17T17:43:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Go 1.28 Release Candidate is released",
+      "link": "https://go.dev/doc/go1.28",
+      "pubDate": "2026-12-17T17:08:18+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "pubDate": "2026-12-17T17:05:34+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "link": "https://tasklet.ai/careers/customer-success-engineer",
+      "pubDate": "2026-12-17T17:00:14+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "WebKit Features for Safari 27.3",
       "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
       "pubDate": "2026-12-17T16:40:27+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I Miss My Humans",
-      "link": "https://www.parand.com/i-miss-my-humans.html",
-      "pubDate": "2026-12-17T16:38:20+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cloudflare warrant cannary **RSS FEED** last updated 2024",
-      "link": "https://www.cloudflare.com/transparency/rss.xml",
-      "pubDate": "2026-12-17T16:38:05+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Mistral 5 Flash and Nano",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "pubDate": "2026-12-17T16:05:10+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-      "pubDate": "2026-12-17T15:52:14+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "New Mistral Model",
-      "link": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "pubDate": "2026-12-17T15:30:01+00:00",
       "source": "Hacker News"
     },
     {
@@ -117,184 +129,172 @@
       "source": "Hacker News"
     },
     {
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "link": "https://www.impulselabs.ai/",
+      "pubDate": "2026-12-17T15:08:05+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "link": "https://opencode.ai/changelog/v2.6.0",
       "pubDate": "2026-12-17T15:01:06+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-      "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-      "pubDate": "2026-12-17T14:45:10+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "pubDate": "2026-12-17T14:24:52+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "link": "https://news.ycombinator.com/item?id=50936177",
-      "pubDate": "2026-12-17T14:24:41+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "pubDate": "2026-12-17T14:22:02+00:00",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "link": "https://openii.gs/",
+      "pubDate": "2026-12-17T14:31:16+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
     {
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "pubDate": "2026-12-17T16:57:03+00:00",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "pubDate": "2026-12-17T20:52:29+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "pubDate": "2026-12-17T16:00:00+00:00",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "pubDate": "2026-12-17T19:55:41+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
-      "pubDate": "2026-12-17T15:55:01+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "pubDate": "2026-12-17T15:21:16+00:00",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "pubDate": "2026-12-17T19:30:32+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-      "pubDate": "2026-12-17T15:14:50+00:00",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "pubDate": "2026-12-17T19:01:29+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
-      "pubDate": "2026-12-17T15:14:11+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-      "pubDate": "2026-12-17T15:00:00+00:00",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "pubDate": "2026-12-17T18:29:37+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "【专访】从新闻主播到国安囚犯：成蕾的1154天牢狱岁月",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E5%BE%9E%E6%96%B0%E8%81%9E%E4%B8%BB%E6%92%AD%E5%88%B0%E5%9C%8B%E5%AE%89%E5%9B%9A%E7%8A%AF-%E6%88%90%E8%95%BE%E7%9A%841154%E5%A4%A9%E7%89%A2%E7%8D%84%E6%AD%B2%E6%9C%88",
-      "pubDate": "2026-12-17T14:43:04+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "Spotify now lets users upload and stream their own audio across devices",
-      "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-      "pubDate": "2026-12-17T14:39:21+00:00",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "pubDate": "2026-12-17T18:09:35+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "pubDate": "2026-12-17T14:30:22+00:00",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "pubDate": "2026-12-17T18:00:31+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "Cybersecurity leaders are not alright",
-      "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
-      "pubDate": "2026-12-17T13:45:00+00:00",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "pubDate": "2026-12-17T18:00:08+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "美驻台官员曾在外交电报中警告：英伟达芯片经台湾大规模走私至中国",
-      "link": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261217-%E7%BE%8E%E9%A9%BB%E5%8F%B0%E5%AE%98%E5%91%98%E6%9B%BE%E5%9C%A8%E5%A4%96%E4%BA%A4%E7%94%B5%E6%8A%A5%E4%B8%AD%E8%AD%A6%E5%91%8A-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E7%BB%8F%E5%8F%B0%E6%B9%BE%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%B5%B0%E7%A7%81%E8%87%B3%E4%B8%AD%E5%9B%BD",
-      "pubDate": "2026-12-17T12:51:19+00:00",
-      "source": "RFI经济"
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "pubDate": "2026-12-17T17:42:57+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "pubDate": "2026-12-17T17:30:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "pubDate": "2026-12-17T17:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "pubDate": "2026-12-17T17:00:00+00:00",
+      "source": "TechCrunch"
     }
   ],
   "trending": [
     {
-      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
-      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-      "pubDate": "2026-12-17T16:57:03+00:00",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "pubDate": "2026-12-17T20:52:29+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "WebKit Features for Safari 27.3",
-      "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "pubDate": "2026-12-17T16:40:27+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I Miss My Humans",
-      "link": "https://www.parand.com/i-miss-my-humans.html",
-      "pubDate": "2026-12-17T16:38:20+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Cloudflare warrant cannary **RSS FEED** last updated 2024",
-      "link": "https://www.cloudflare.com/transparency/rss.xml",
-      "pubDate": "2026-12-17T16:38:05+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Mistral 5 Flash and Nano",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "pubDate": "2026-12-17T16:05:10+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "pubDate": "2026-12-17T16:00:00+00:00",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "pubDate": "2026-12-17T19:55:41+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
-      "pubDate": "2026-12-17T15:55:01+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-      "pubDate": "2026-12-17T15:52:14+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "New Mistral Model",
-      "link": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "pubDate": "2026-12-17T15:30:01+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "pubDate": "2026-12-17T15:21:16+00:00",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "pubDate": "2026-12-17T19:30:32+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "USB Lidar",
-      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "pubDate": "2026-12-17T15:17:25+00:00",
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "pubDate": "2026-12-17T19:02:31+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
-      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-      "pubDate": "2026-12-17T15:14:50+00:00",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "pubDate": "2026-12-17T19:01:29+00:00",
       "source": "TechCrunch"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "pubDate": "2026-12-17T18:33:57+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "pubDate": "2026-12-17T18:29:37+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "pubDate": "2026-12-17T18:09:35+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "pubDate": "2026-12-17T18:00:31+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "pubDate": "2026-12-17T18:00:08+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Ask HN: How should I securely shred documents now?",
+      "link": "https://news.ycombinator.com/item?id=50939678",
+      "pubDate": "2026-12-17T17:58:11+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "pubDate": "2026-12-17T17:43:42+00:00",
+      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-17T16:58:58.765012+00:00",
+  "generatedAt": "2026-12-17T20:57:26.190910+00:00",
   "sourceCount": 4
 }
