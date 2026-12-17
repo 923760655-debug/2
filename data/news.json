@@ -75,9 +75,51 @@
   ],
   "tech": [
     {
-      "title": "OpenCode – Degraded Performance",
-      "link": "https://opencode.ai/status/",
-      "pubDate": "2026-12-16T20:58:30+00:00",
+      "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "pubDate": "2026-12-17T01:49:38+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "pubDate": "2026-12-17T01:12:08+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "pubDate": "2026-12-17T00:04:32+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "pubDate": "2026-12-16T23:45:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "pubDate": "2026-12-16T23:44:46+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "pubDate": "2026-12-16T23:28:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pubDate": "2026-12-16T23:02:25+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "pubDate": "2026-12-16T22:05:48+00:00",
       "source": "Hacker News"
     },
     {
@@ -93,63 +135,39 @@
       "source": "Hacker News"
     },
     {
-      "title": "Own Your Phone Initiative",
+      "title": "Own Your Phone",
       "link": "https://www.ownyourphone.org/",
       "pubDate": "2026-12-16T19:58:25+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Xorg-Server 26.1.0",
-      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "pubDate": "2026-12-16T19:55:58+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "pubDate": "2026-12-16T19:34:37+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-      "pubDate": "2026-12-16T19:19:40+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "pubDate": "2026-12-16T19:15:05+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: A relief map you can pour water on",
-      "link": "https://tactile.earth/cloudburst/",
-      "pubDate": "2026-12-16T19:01:09+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "link": "https://annas-archive.gl/",
-      "pubDate": "2026-12-16T18:58:40+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "pubDate": "2026-12-16T18:45:47+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "pubDate": "2026-12-16T17:54:12+00:00",
+      "title": "Upcoming Critical PHP Security Release",
+      "link": "https://www.php.net/archive/2026.php",
+      "pubDate": "2026-12-16T19:56:01+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
     {
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "pubDate": "2026-12-17T01:25:21+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "pubDate": "2026-12-17T01:09:22+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "pubDate": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "pubDate": "2026-12-16T22:40:04+00:00",
       "source": "TechCrunch"
@@ -200,30 +218,72 @@
       "title": "特朗普抛弃乌克兰  法国主持“反导联盟”力挺泽连斯基",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%9B%E5%BC%83%E4%B9%8C%E5%85%8B%E5%85%B0-%E6%B3%95%E5%9B%BD%E4%B8%BB%E6%8C%81-%E5%8F%8D%E5%AF%BC%E8%81%94%E7%9B%9F-%E5%8A%9B%E6%8C%BA%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA",
       "pubDate": "2026-12-16T21:38:12+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "英伟达丑闻持续发酵 纽约州总检察长启动调查",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%91%E9%97%BB%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5-%E7%BA%BD%E7%BA%A6%E5%B7%9E%E6%80%BB%E6%A3%80%E5%AF%9F%E9%95%BF%E5%90%AF%E5%8A%A8%E8%B0%83%E6%9F%A5",
-      "pubDate": "2026-12-16T21:27:43+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%81%94%E6%89%8B%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E5%A4%B4-%E8%A6%81%E6%B1%82%E5%AE%9E%E6%96%BD%E7%8B%AC%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%91%E7%AE%A1",
-      "pubDate": "2026-12-16T21:25:00+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261216-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%8A%B5%E8%BE%BE%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E5%87%BA%E5%B8%AD%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A-%E5%AF%BB%E6%B1%82%E6%AC%A7%E6%B4%B2%E7%9B%9F%E5%8F%8B%E6%94%AF%E6%8C%81",
-      "pubDate": "2026-12-16T21:21:29+00:00",
       "source": "RFI经济"
     }
   ],
   "trending": [
     {
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "pubDate": "2026-12-17T01:49:38+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "pubDate": "2026-12-17T01:25:21+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "pubDate": "2026-12-17T01:12:08+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "pubDate": "2026-12-17T01:09:22+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "pubDate": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "pubDate": "2026-12-17T00:04:32+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "pubDate": "2026-12-16T23:45:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "pubDate": "2026-12-16T23:44:46+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "pubDate": "2026-12-16T23:28:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pubDate": "2026-12-16T23:02:25+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "pubDate": "2026-12-16T22:40:04+00:00",
       "source": "TechCrunch"
@@ -233,68 +293,8 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%B9%A0%E7%89%B9%E4%BC%9A-%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%80%E8%8E%B7%E6%97%A0%E5%87%A0",
       "pubDate": "2026-12-16T22:39:58+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "pubDate": "2026-12-16T22:30:49+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "pubDate": "2026-12-16T22:01:11+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-      "pubDate": "2026-12-16T21:51:20+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "旅法大熊猫双胞胎即将回国 新一对明年1月抵法",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261216-%E6%97%85%E6%B3%95%E5%A4%A7%E7%86%8A%E7%8C%AB%E5%8F%8C%E8%83%9E%E8%83%8E%E5%8D%B3%E5%B0%86%E5%9B%9E%E5%9B%BD-%E6%96%B0%E4%B8%80%E5%AF%B9%E6%98%8E%E5%B9%B41%E6%9C%88%E6%8A%B5%E6%B3%95",
-      "pubDate": "2026-12-16T21:47:02+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "俄乌再度互换战俘 双方各释放502人 美国特使现场见证",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261216-%E4%BF%84%E4%B9%8C%E5%86%8D%E5%BA%A6%E4%BA%92%E6%8D%A2%E6%88%98%E4%BF%98-%E5%8F%8C%E6%96%B9%E5%90%84%E9%87%8A%E6%94%BE502%E4%BA%BA-%E7%BE%8E%E5%9B%BD%E7%89%B9%E4%BD%BF%E7%8E%B0%E5%9C%BA%E8%A7%81%E8%AF%81",
-      "pubDate": "2026-12-16T21:43:25+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国副外长华春莹再出任外交部发言人",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E4%B8%AD%E5%9B%BD%E5%89%AF%E5%A4%96%E9%95%BF%E5%8D%8E%E6%98%A5%E8%8E%B9%E5%86%8D%E5%87%BA%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%8F%91%E8%A8%80%E4%BA%BA",
-      "pubDate": "2026-12-16T21:38:39+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "特朗普抛弃乌克兰  法国主持“反导联盟”力挺泽连斯基",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261216-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%9B%E5%BC%83%E4%B9%8C%E5%85%8B%E5%85%B0-%E6%B3%95%E5%9B%BD%E4%B8%BB%E6%8C%81-%E5%8F%8D%E5%AF%BC%E8%81%94%E7%9B%9F-%E5%8A%9B%E6%8C%BA%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA",
-      "pubDate": "2026-12-16T21:38:12+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "英伟达丑闻持续发酵 纽约州总检察长启动调查",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E4%B8%91%E9%97%BB%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5-%E7%BA%BD%E7%BA%A6%E5%B7%9E%E6%80%BB%E6%A3%80%E5%AF%9F%E9%95%BF%E5%90%AF%E5%8A%A8%E8%B0%83%E6%9F%A5",
-      "pubDate": "2026-12-16T21:27:43+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "美国四州联手起诉中美AI巨头 要求实施独立安全监管",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261216-%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%81%94%E6%89%8B%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8Eai%E5%B7%A8%E5%A4%B4-%E8%A6%81%E6%B1%82%E5%AE%9E%E6%96%BD%E7%8B%AC%E7%AB%8B%E5%AE%89%E5%85%A8%E7%9B%91%E7%AE%A1",
-      "pubDate": "2026-12-16T21:25:00+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "泽连斯基抵达布鲁塞尔出席欧盟峰会 寻求欧洲盟友支持",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261216-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%8A%B5%E8%BE%BE%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94%E5%87%BA%E5%B8%AD%E6%AC%A7%E7%9B%9F%E5%B3%B0%E4%BC%9A-%E5%AF%BB%E6%B1%82%E6%AC%A7%E6%B4%B2%E7%9B%9F%E5%8F%8B%E6%94%AF%E6%8C%81",
-      "pubDate": "2026-12-16T21:21:29+00:00",
-      "source": "法国国际广播电台"
     }
   ],
-  "generatedAt": "2026-12-16T23:16:17.301150+00:00",
+  "generatedAt": "2026-12-17T03:41:50.310591+00:00",
   "sourceCount": 4
 }
