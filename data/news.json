@@ -1,6 +1,12 @@
 {
   "world": [
     {
+      "title": "三艘商船黑海遇袭 罗马尼亚谴责俄罗斯",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF",
+      "pubDate": "2026-12-19T22:52:51+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "一件长袍能气死中国？——『沙丘3』首映被取消引爆热议",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%80%E4%BB%B6%E9%95%BF%E8%A2%8D%E8%83%BD%E6%B0%94%E6%AD%BB%E4%B8%AD%E5%9B%BD-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%83%AD%E8%AE%AE",
       "pubDate": "2026-12-19T22:38:58+00:00",
@@ -65,25 +71,37 @@
       "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%B0%86%E8%B0%83%E6%9F%A5%E7%89%B9%E6%9C%97%E6%99%AE%E5%A6%82%E4%BD%95%E5%B0%86%E7%BE%8E%E5%9B%BD%E6%8B%96%E5%85%A5%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
       "pubDate": "2026-12-19T15:08:24+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "万斯成保守派大会焦点，酝酿竞选总统",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E4%B8%87%E6%96%AF%E6%88%90%E4%BF%9D%E5%AE%88%E6%B4%BE%E5%A4%A7%E4%BC%9A%E7%84%A6%E7%82%B9%EF%BC%8C%E9%85%9D%E9%85%BF%E7%AB%9E%E9%80%89%E6%80%BB%E7%BB%9F",
-      "pubDate": "2026-12-19T14:17:37+00:00",
-      "source": "法国国际广播电台"
     }
   ],
   "tech": [
     {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "pubDate": "2026-12-19T20:02:01+00:00",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/#exploitation",
+      "pubDate": "2026-12-19T23:40:53+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "pubDate": "2026-12-19T19:26:41+00:00",
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "pubDate": "2026-12-19T22:47:07+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "link": "https://sshu.sh/",
+      "pubDate": "2026-12-19T22:27:57+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "pubDate": "2026-12-19T20:49:45+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "pubDate": "2026-12-19T20:02:01+00:00",
       "source": "Hacker News"
     },
     {
@@ -93,15 +111,9 @@
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
       "link": "https://news.ycombinator.com/item?id=50968353",
       "pubDate": "2026-12-19T18:29:30+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-      "pubDate": "2026-12-19T18:23:30+00:00",
       "source": "Hacker News"
     },
     {
@@ -133,21 +145,15 @@
       "link": "https://github.com/the-shop/mitnc",
       "pubDate": "2026-12-19T16:14:51+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "link": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "pubDate": "2026-12-19T16:08:32+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "pubDate": "2026-12-19T15:58:33+00:00",
-      "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "三艘商船黑海遇袭 罗马尼亚谴责俄罗斯",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF",
+      "pubDate": "2026-12-19T22:52:51+00:00",
+      "source": "RFI经济"
+    },
     {
       "title": "一件长袍能气死中国？——『沙丘3』首映被取消引爆热议",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%80%E4%BB%B6%E9%95%BF%E8%A2%8D%E8%83%BD%E6%B0%94%E6%AD%BB%E4%B8%AD%E5%9B%BD-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%83%AD%E8%AE%AE",
@@ -213,20 +219,38 @@
       "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
       "pubDate": "2026-12-19T18:00:00+00:00",
       "source": "TechCrunch"
-    },
-    {
-      "title": "台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却”",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261219-%E5%8F%B0%E6%B9%BE%E5%AD%A6%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87%E4%BA%A7%E5%9C%B0%E8%AF%B4%E8%83%8C%E5%90%8E%E7%9A%84-%E6%88%98%E7%95%A5%E9%80%80%E5%8D%B4",
-      "pubDate": "2026-12-19T17:33:28+00:00",
-      "source": "RFI经济"
     }
   ],
   "trending": [
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/#exploitation",
+      "pubDate": "2026-12-19T23:40:53+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "三艘商船黑海遇袭 罗马尼亚谴责俄罗斯",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%89%E8%89%98%E5%95%86%E8%88%B9%E9%BB%91%E6%B5%B7%E9%81%87%E8%A2%AD-%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%BD%97%E6%96%AF",
+      "pubDate": "2026-12-19T22:52:51+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "pubDate": "2026-12-19T22:47:07+00:00",
+      "source": "Hacker News"
+    },
     {
       "title": "一件长袍能气死中国？——『沙丘3』首映被取消引爆热议",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E4%B8%80%E4%BB%B6%E9%95%BF%E8%A2%8D%E8%83%BD%E6%B0%94%E6%AD%BB%E4%B8%AD%E5%9B%BD-%E6%B2%99%E4%B8%983%E9%A6%96%E6%98%A0%E8%A2%AB%E5%8F%96%E6%B6%88%E5%BC%95%E7%88%86%E7%83%AD%E8%AE%AE",
       "pubDate": "2026-12-19T22:38:58+00:00",
       "source": "法国国际广播电台"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "link": "https://sshu.sh/",
+      "pubDate": "2026-12-19T22:27:57+00:00",
+      "source": "Hacker News"
     },
     {
       "title": "德国电动汽车购车补贴：约四分之一获补贴汽车来自中国",
@@ -269,32 +293,8 @@
       "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261219-%E6%B3%95%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%86%8D%E5%BA%A6%E7%88%86%E5%8F%91%E6%8A%97%E8%AE%AE%E7%94%9F%E6%B4%BB%E6%88%90%E6%9C%AC%E9%AB%98%E6%B6%A8%E7%A4%BA%E5%A8%81%E6%B4%BB%E5%8A%A8-662%E4%BA%BA%E8%A2%AB%E6%8D%95-%E5%86%85%E6%94%BF%E9%83%A8%E7%A7%B0%E5%AE%89%E4%BF%9D%E9%83%A8%E7%BD%B2%E6%88%90%E6%95%88%E6%98%BE%E8%91%97",
       "pubDate": "2026-12-19T21:22:24+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "pubDate": "2026-12-19T20:43:28+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "pubDate": "2026-12-19T20:05:57+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-      "pubDate": "2026-12-19T20:02:01+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "pubDate": "2026-12-19T19:26:41+00:00",
-      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-19T22:46:01.377404+00:00",
+  "generatedAt": "2026-12-20T01:30:13.468861+00:00",
   "sourceCount": 4
 }
