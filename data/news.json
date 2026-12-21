@@ -1,6 +1,12 @@
 {
   "world": [
     {
+      "title": "美国国会能否堵死中国获取尖端芯片之路",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
+      "pubDate": "2026-12-20T22:27:23+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "日本关西经济团体时隔两年20日赴北京访问",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E5%9B%A2%E4%BD%93%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B420%E6%97%A5%E8%B5%B4%E5%8C%97%E4%BA%AC%E8%AE%BF%E9%97%AE",
       "pubDate": "2026-12-20T21:27:44+00:00",
@@ -65,15 +71,21 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261220-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E5%8F%98%E6%9A%B4%E5%8A%9B%E5%86%B2%E7%AA%81-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%8B%9F%E5%94%AE%E4%BB%A5%E8%89%B2%E5%88%9770%E4%BA%BF%E7%BE%8E%E5%85%83%E6%AD%A6%E5%99%A8",
       "pubDate": "2026-12-20T13:41:51+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "熊猫外交：中国让世界各地动物园付出高昂代价",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
-      "pubDate": "2026-12-20T13:35:54+00:00",
-      "source": "法国国际广播电台"
     }
   ],
   "tech": [
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "pubDate": "2026-12-20T23:18:37+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "pubDate": "2026-12-20T22:37:03+00:00",
+      "source": "Hacker News"
+    },
     {
       "title": "An Unneccessary Number of Alphas",
       "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
@@ -87,7 +99,7 @@
       "source": "Hacker News"
     },
     {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "pubDate": "2026-12-20T19:52:05+00:00",
       "source": "Hacker News"
@@ -102,12 +114,6 @@
       "title": "A 17 year old macOS bug",
       "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "pubDate": "2026-12-20T18:11:16+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "What models do when humanity disappears",
-      "link": "https://octopus-os.si/experiments/silent-earth/",
-      "pubDate": "2026-12-20T18:09:31+00:00",
       "source": "Hacker News"
     },
     {
@@ -139,15 +145,15 @@
       "link": "https://news.ycombinator.com/item?id=50977627",
       "pubDate": "2026-12-20T15:06:01+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "link": "https://github.com/LEXUGE/robotic",
-      "pubDate": "2026-12-20T12:37:23+00:00",
-      "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "美国国会能否堵死中国获取尖端芯片之路",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
+      "pubDate": "2026-12-20T22:27:23+00:00",
+      "source": "RFI经济"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -213,15 +219,27 @@
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "pubDate": "2026-12-20T17:26:34+00:00",
       "source": "TechCrunch"
-    },
-    {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "pubDate": "2026-12-20T17:05:00+00:00",
-      "source": "TechCrunch"
     }
   ],
   "trending": [
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "pubDate": "2026-12-20T23:18:37+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "pubDate": "2026-12-20T22:37:03+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "美国国会能否堵死中国获取尖端芯片之路",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
+      "pubDate": "2026-12-20T22:27:23+00:00",
+      "source": "法国国际广播电台"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -275,26 +293,8 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B9%8C%E5%85%8B%E5%85%B0%E5%86%8D%E6%AC%A1%E7%A9%BA%E8%A2%AD%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%AF%BC%E8%87%B4%E4%BA%A4%E9%80%9A%E4%B8%AD%E6%96%AD",
       "pubDate": "2026-12-20T20:59:41+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国工厂的灯正在熄灭——机器人不需要灯光",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%8E%82%E7%9A%84%E7%81%AF%E6%AD%A3%E5%9C%A8%E7%86%84%E7%81%AD-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8D%E9%9C%80%E8%A6%81%E7%81%AF%E5%85%89",
-      "pubDate": "2026-12-20T20:53:27+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Iskierka – programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "pubDate": "2026-12-20T20:53:11+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "pubDate": "2026-12-20T19:52:05+00:00",
-      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-20T21:58:54.880649+00:00",
+  "generatedAt": "2026-12-21T00:54:20.416585+00:00",
   "sourceCount": 4
 }
