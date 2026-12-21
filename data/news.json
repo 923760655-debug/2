@@ -1,6 +1,12 @@
 {
   "world": [
     {
+      "title": "12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261221-12%E6%9C%8820%E6%97%A5%E5%B7%B4%E9%BB%8E%E6%B8%B8%E8%A1%8C-%E7%BA%AA%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%EF%BC%8C%E4%BA%9A%E6%B4%B2%E9%9D%A2%E5%AD%94%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E8%A1%A8%E8%BE%BE%E5%85%AC%E6%B0%91%E5%8F%82%E6%94%BF%E6%84%8F%E8%AF%86",
+      "pubDate": "2026-12-21T01:36:27+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "美国国会能否堵死中国获取尖端芯片之路",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
       "pubDate": "2026-12-20T22:27:23+00:00",
@@ -65,89 +71,95 @@
       "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E9%87%91%E6%AD%A3%E6%81%A9%E6%8F%90%E5%87%BA2027%E5%B9%B4%E6%96%BD%E6%94%BF%E6%96%B9%E9%92%88%EF%BC%8C%E6%9A%82%E6%9C%AA%E6%B6%89%E5%8F%8A%E6%A0%B8%E9%97%AE%E9%A2%98",
       "pubDate": "2026-12-20T14:15:47+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "特拉维夫反政府示威变暴力冲突  华盛顿拟售以色列70亿美元武器",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261220-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E5%8F%98%E6%9A%B4%E5%8A%9B%E5%86%B2%E7%AA%81-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%8B%9F%E5%94%AE%E4%BB%A5%E8%89%B2%E5%88%9770%E4%BA%BF%E7%BE%8E%E5%85%83%E6%AD%A6%E5%99%A8",
-      "pubDate": "2026-12-20T13:41:51+00:00",
-      "source": "法国国际广播电台"
     }
   ],
   "tech": [
     {
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "pubDate": "2026-12-20T23:18:37+00:00",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "pubDate": "2026-12-21T03:14:44+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "link": "https://arxiv.org/abs/2611.34923",
-      "pubDate": "2026-12-20T22:37:03+00:00",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "pubDate": "2026-12-21T03:09:08+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "An Unneccessary Number of Alphas",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "pubDate": "2026-12-20T21:04:16+00:00",
+      "title": "MIT IAP 2027",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "pubDate": "2026-12-21T02:36:01+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Iskierka – programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "pubDate": "2026-12-20T20:53:11+00:00",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "pubDate": "2026-12-21T01:59:29+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "pubDate": "2026-12-20T19:52:05+00:00",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "pubDate": "2026-12-21T01:58:31+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "pubDate": "2026-12-20T18:22:56+00:00",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "pubDate": "2026-12-21T01:45:19+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "pubDate": "2026-12-20T18:11:16+00:00",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pubDate": "2026-12-21T01:30:52+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "pubDate": "2026-12-20T17:54:24+00:00",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "pubDate": "2026-12-21T00:50:08+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "pubDate": "2026-12-20T17:41:43+00:00",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "pubDate": "2026-12-21T00:41:17+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "pubDate": "2026-12-20T16:57:50+00:00",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "pubDate": "2026-12-21T00:30:04+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "pubDate": "2026-12-20T15:23:44+00:00",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "pubDate": "2026-12-21T00:22:16+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "link": "https://news.ycombinator.com/item?id=50977627",
-      "pubDate": "2026-12-20T15:06:01+00:00",
+      "title": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "pubDate": "2026-12-20T23:50:36+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261221-12%E6%9C%8820%E6%97%A5%E5%B7%B4%E9%BB%8E%E6%B8%B8%E8%A1%8C-%E7%BA%AA%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%EF%BC%8C%E4%BA%9A%E6%B4%B2%E9%9D%A2%E5%AD%94%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E8%A1%A8%E8%BE%BE%E5%85%AC%E6%B0%91%E5%8F%82%E6%94%BF%E6%84%8F%E8%AF%86",
+      "pubDate": "2026-12-21T01:36:27+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "pubDate": "2026-12-21T01:00:00+00:00",
+      "source": "TechCrunch"
+    },
     {
       "title": "美国国会能否堵死中国获取尖端芯片之路",
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
@@ -207,94 +219,82 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%8E%82%E7%9A%84%E7%81%AF%E6%AD%A3%E5%9C%A8%E7%86%84%E7%81%AD-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8D%E9%9C%80%E8%A6%81%E7%81%AF%E5%85%89",
       "pubDate": "2026-12-20T20:53:27+00:00",
       "source": "RFI经济"
-    },
-    {
-      "title": "The underrated pleasures of an internet radio",
-      "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-      "pubDate": "2026-12-20T18:34:00+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "pubDate": "2026-12-20T17:26:34+00:00",
-      "source": "TechCrunch"
     }
   ],
   "trending": [
     {
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "pubDate": "2026-12-20T23:18:37+00:00",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "pubDate": "2026-12-21T03:14:44+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Mixture-of-Loops Transformer",
-      "link": "https://arxiv.org/abs/2611.34923",
-      "pubDate": "2026-12-20T22:37:03+00:00",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "pubDate": "2026-12-21T03:09:08+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "美国国会能否堵死中国获取尖端芯片之路",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E8%83%BD%E5%90%A6%E5%A0%B5%E6%AD%BB%E4%B8%AD%E5%9B%BD%E8%8E%B7%E5%8F%96%E5%B0%96%E7%AB%AF%E8%8A%AF%E7%89%87%E4%B9%8B%E8%B7%AF",
-      "pubDate": "2026-12-20T22:27:23+00:00",
+      "title": "MIT IAP 2027",
+      "link": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "pubDate": "2026-12-21T02:36:01+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "link": "https://words.filippo.io/yubikey-agent-pqc/",
+      "pubDate": "2026-12-21T01:59:29+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "pubDate": "2026-12-21T01:58:31+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "pubDate": "2026-12-21T01:45:19+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识",
+      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261221-12%E6%9C%8820%E6%97%A5%E5%B7%B4%E9%BB%8E%E6%B8%B8%E8%A1%8C-%E7%BA%AA%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2%EF%BC%8C%E4%BA%9A%E6%B4%B2%E9%9D%A2%E5%AD%94%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E8%A1%A8%E8%BE%BE%E5%85%AC%E6%B0%91%E5%8F%82%E6%94%BF%E6%84%8F%E8%AF%86",
+      "pubDate": "2026-12-21T01:36:27+00:00",
       "source": "法国国际广播电台"
     },
     {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "pubDate": "2026-12-20T21:48:42+00:00",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pubDate": "2026-12-21T01:30:52+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "pubDate": "2026-12-21T01:00:00+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "日本关西经济团体时隔两年20日赴北京访问",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E5%9B%A2%E4%BD%93%E6%97%B6%E9%9A%94%E4%B8%A4%E5%B9%B420%E6%97%A5%E8%B5%B4%E5%8C%97%E4%BA%AC%E8%AE%BF%E9%97%AE",
-      "pubDate": "2026-12-20T21:27:44+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E9%AB%98%E6%A0%A1%E6%8E%A8%E5%87%BA-%E5%AE%98%E6%96%B9%E7%BF%BB%E5%A2%99-%E6%9C%8D%E5%8A%A1-%E5%B8%88%E7%94%9F%E5%8F%AF%E5%AE%9E%E5%90%8D%E8%AE%BF%E9%97%AE%E8%B0%B7%E6%AD%8C%E5%AD%A6%E6%9C%AF%E5%92%8C%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
-      "pubDate": "2026-12-20T21:22:03+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "马克龙将赴黎巴嫩与法国维和官兵共度圣诞节",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261220-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%B0%86%E8%B5%B4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E4%B8%8E%E6%B3%95%E5%9B%BD%E7%BB%B4%E5%92%8C%E5%AE%98%E5%85%B5%E5%85%B1%E5%BA%A6%E5%9C%A3%E8%AF%9E%E8%8A%82",
-      "pubDate": "2026-12-20T21:17:58+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "世卫组织：中国发现3例中东呼吸综合征病例 1人死亡",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87-%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%8E%B03%E4%BE%8B%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81%E7%97%85%E4%BE%8B-1%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-      "pubDate": "2026-12-20T21:14:07+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "美国参议院通过三项芯片出口管制法案 众议院料于21日表决",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3",
-      "pubDate": "2026-12-20T21:08:17+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "pubDate": "2026-12-20T21:05:06+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "An Unneccessary Number of Alphas",
-      "link": "https://thejpster.org.uk/blog/blog-2026-12-16/",
-      "pubDate": "2026-12-20T21:04:16+00:00",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "pubDate": "2026-12-21T00:50:08+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "乌克兰再次空袭克里米亚大桥导致交通中断",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B9%8C%E5%85%8B%E5%85%B0%E5%86%8D%E6%AC%A1%E7%A9%BA%E8%A2%AD%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%AF%BC%E8%87%B4%E4%BA%A4%E9%80%9A%E4%B8%AD%E6%96%AD",
-      "pubDate": "2026-12-20T20:59:41+00:00",
-      "source": "法国国际广播电台"
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "pubDate": "2026-12-21T00:41:17+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "link": "https://news.ycombinator.com/item?id=50983558",
+      "pubDate": "2026-12-21T00:30:04+00:00",
+      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-21T00:54:20.416585+00:00",
+  "generatedAt": "2026-12-21T06:33:59.225155+00:00",
   "sourceCount": 4
 }
