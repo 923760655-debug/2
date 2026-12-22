@@ -75,75 +75,75 @@
   ],
   "tech": [
     {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "pubDate": "2026-12-21T22:14:26+00:00",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "pubDate": "2026-12-22T03:39:25+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "pubDate": "2026-12-21T22:00:36+00:00",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "pubDate": "2026-12-22T03:33:41+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "pubDate": "2026-12-21T21:46:34+00:00",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "pubDate": "2026-12-22T02:25:42+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "pubDate": "2026-12-21T21:10:34+00:00",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "pubDate": "2026-12-22T02:18:16+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Tell HN: Google Search syndication hearing is on live now",
-      "link": "https://news.ycombinator.com/item?id=50997356",
-      "pubDate": "2026-12-21T21:03:46+00:00",
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "pubDate": "2026-12-22T02:10:43+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "link": "https://www.cgd.pt/",
-      "pubDate": "2026-12-21T20:57:27+00:00",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "link": "https://mesmer.tools/free-tools/tts-generator",
+      "pubDate": "2026-12-22T00:48:53+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "2026-12-22T00:09:39+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "link": "https://twitter.com/littmath/status/2135122318204526837",
+      "pubDate": "2026-12-21T23:59:00+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "pubDate": "2026-12-21T23:42:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "pubDate": "2026-12-21T23:34:20+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "link": "https://iacr.org/policy/ai_statement.html",
+      "pubDate": "2026-12-21T22:56:11+00:00",
       "source": "Hacker News"
     },
     {
       "title": "macOS Golden Gate 27.3.1 Released",
       "link": "https://support.apple.com/en-us/150285",
       "pubDate": "2026-12-21T20:56:46+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "link": "https://www.jonat.li/writing/share-your-traces",
-      "pubDate": "2026-12-21T20:45:25+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "link": "https://google.github.io/GNM/",
-      "pubDate": "2026-12-21T20:41:55+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "link": "https://commontraces.org/",
-      "pubDate": "2026-12-21T19:52:37+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "pubDate": "2026-12-21T19:36:02+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "pubDate": "2026-12-21T19:10:16+00:00",
       "source": "Hacker News"
     }
   ],
@@ -223,15 +223,69 @@
   ],
   "trending": [
     {
-      "title": "The unreasonable effectiveness of affine transformations",
-      "link": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations/",
-      "pubDate": "2026-12-21T22:14:26+00:00",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "pubDate": "2026-12-22T03:39:25+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "pubDate": "2026-12-21T22:00:36+00:00",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "pubDate": "2026-12-22T03:33:41+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "pubDate": "2026-12-22T02:25:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "pubDate": "2026-12-22T02:18:16+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "pubDate": "2026-12-22T02:10:43+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "link": "https://mesmer.tools/free-tools/tts-generator",
+      "pubDate": "2026-12-22T00:48:53+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "2026-12-22T00:09:39+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "link": "https://twitter.com/littmath/status/2135122318204526837",
+      "pubDate": "2026-12-21T23:59:00+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "link": "https://github.com/apple/container",
+      "pubDate": "2026-12-21T23:42:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "pubDate": "2026-12-21T23:34:20+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "link": "https://iacr.org/policy/ai_statement.html",
+      "pubDate": "2026-12-21T22:56:11+00:00",
       "source": "Hacker News"
     },
     {
@@ -239,62 +293,8 @@
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "pubDate": "2026-12-21T21:55:48+00:00",
       "source": "TechCrunch"
-    },
-    {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "pubDate": "2026-12-21T21:46:34+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "pubDate": "2026-12-21T21:46:02+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "pubDate": "2026-12-21T21:41:00+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "pubDate": "2026-12-21T21:35:40+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "pubDate": "2026-12-21T21:31:09+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "美众议院：“我们不能对出口管制掉以轻心”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
-      "pubDate": "2026-12-21T21:21:45+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国向世卫通报中东呼吸综合征病例",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%96%E5%8D%AB%E9%80%9A%E6%8A%A5%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81%E7%97%85%E4%BE%8B",
-      "pubDate": "2026-12-21T21:15:23+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "C919新开上海至澳门航线",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-c919%E6%96%B0%E5%BC%80%E4%B8%8A%E6%B5%B7%E8%87%B3%E6%BE%B3%E9%97%A8%E8%88%AA%E7%BA%BF",
-      "pubDate": "2026-12-21T21:11:16+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Starship Flight 16",
-      "link": "https://www.spacex.com/launches/starship-flight-16",
-      "pubDate": "2026-12-21T21:10:34+00:00",
-      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-21T23:19:33.146708+00:00",
+  "generatedAt": "2026-12-22T04:37:11.620141+00:00",
   "sourceCount": 4
 }
