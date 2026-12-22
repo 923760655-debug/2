@@ -1,6 +1,66 @@
 {
   "world": [
     {
+      "title": "俄罗斯揭幕一座纪念俄朝士兵的纪念碑",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E4%BF%84%E7%BD%97%E6%96%AF%E6%8F%AD%E5%B9%95%E4%B8%80%E5%BA%A7%E7%BA%AA%E5%BF%B5%E4%BF%84%E6%9C%9D%E5%A3%AB%E5%85%B5%E7%9A%84%E7%BA%AA%E5%BF%B5%E7%A2%91",
+      "pubDate": "2026-12-22T19:06:27+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "马拉多纳死亡案：六名被定罪的医护人员将提起上诉",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88-%E5%85%AD%E5%90%8D%E8%A2%AB%E5%AE%9A%E7%BD%AA%E7%9A%84%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E5%B0%86%E6%8F%90%E8%B5%B7%E4%B8%8A%E8%AF%89",
+      "pubDate": "2026-12-22T18:33:10+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "未来的特朗普博物馆正收购红十字会总部大楼   民主党震惊",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E6%94%B6%E8%B4%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC-%E6%B0%91%E4%B8%BB%E5%85%9A%E9%9C%87%E6%83%8A",
+      "pubDate": "2026-12-22T17:41:22+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A-%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2-%E6%8E%A8%E5%87%BA%E6%96%B0%E6%A8%A1%E5%9E%8B-%E7%A7%B0%E5%8F%AF%E9%80%82%E9%85%8D%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87",
+      "pubDate": "2026-12-22T17:03:19+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "法国2027年借债创新高 达3400亿欧元",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD2027%E5%B9%B4%E5%80%9F%E5%80%BA%E5%88%9B%E6%96%B0%E9%AB%98-%E8%BE%BE3400%E4%BA%BF%E6%AC%A7%E5%85%83",
+      "pubDate": "2026-12-22T16:09:40+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "香港多家券商遭网络攻击 监管机构紧急示警",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%A6%99%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%B8%E5%95%86%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E7%9B%91%E7%AE%A1%E6%9C%BA%E6%9E%84%E7%B4%A7%E6%80%A5%E7%A4%BA%E8%AD%A6",
+      "pubDate": "2026-12-22T14:53:36+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "法国缉毒创纪录 2025年查获可卡因84.3吨",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD%E7%BC%89%E6%AF%92%E5%88%9B%E7%BA%AA%E5%BD%95-%E5%8F%A4%E6%9F%AF%E7%A2%B1%E6%9F%A5%E8%8E%B784-3%E5%90%A8",
+      "pubDate": "2026-12-22T14:33:47+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "欧洲央行吁民众备现金 防范网络攻击风险",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91-%E9%98%B2%E8%8C%83%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E9%A3%8E%E9%99%A9",
+      "pubDate": "2026-12-22T14:03:43+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "塞尔维亚炸药厂爆炸死亡人数升至20人",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%82%B8%E8%8D%AF%E5%8E%82%E7%88%86%E7%82%B8%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E5%8D%87%E8%87%B320%E4%BA%BA",
+      "pubDate": "2026-12-22T13:32:05+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "日本关注外资购地安全风险 中国买家占比最高",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E6%B3%A8%E5%A4%96%E8%B5%84%E8%B4%AD%E5%9C%B0%E5%AE%89%E5%85%A8%E9%A3%8E%E9%99%A9-%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E5%8D%A0%E6%AF%94%E6%9C%80%E9%AB%98",
+      "pubDate": "2026-12-22T13:23:27+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "马来西亚政局动荡 安华拒解散国会",
       "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%94%BF%E5%B1%80%E5%8A%A8%E8%8D%A1-%E5%AE%89%E5%8D%8E%E6%8B%92%E8%A7%A3%E6%95%A3%E5%9B%BD%E4%BC%9A",
       "pubDate": "2026-12-22T12:05:24+00:00",
@@ -10,291 +70,231 @@
       "title": "国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力",
       "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261222-%E5%9B%BD%E4%BC%9A%E4%B8%8D%E5%86%8D%E5%AE%B9%E5%BF%8D%E7%99%BD%E5%AE%AB%E4%B8%8E%E5%8C%97%E4%BA%AC%E8%B0%88%E5%88%A4%E4%BB%A5%E8%8A%AF%E7%89%87%E4%B8%BA%E7%AD%B9%E7%A0%81%EF%BC%8C%E6%9B%BF%E5%AF%B9%E5%8D%8E-%E9%B9%B0%E6%B4%BE-%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E5%8A%9B",
       "pubDate": "2026-12-22T10:16:37+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "马克龙会晤黎巴嫩总统 聚集真主党与维和部署",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E9%A9%AC%E5%85%8B%E9%BE%99%E4%BC%9A%E6%99%A4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%80%BB%E7%BB%9F-%E8%81%9A%E9%9B%86%E7%9C%9F%E4%B8%BB%E5%85%9A%E4%B8%8E%E7%BB%B4%E5%92%8C%E9%83%A8%E7%BD%B2",
-      "pubDate": "2026-12-22T10:09:27+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "特朗普首次会见以色列新总理 中东议题成焦点",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%A7%81%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86-%E4%B8%AD%E4%B8%9C%E8%AE%AE%E9%A2%98%E6%88%90%E7%84%A6%E7%82%B9",
-      "pubDate": "2026-12-22T10:03:03+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "DeepSeek擬向普通用户收费 网络安全议题持续受关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-deepseek%E9%A6%96%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%AE%E9%A2%98%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5",
-      "pubDate": "2026-12-22T09:53:45+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "日本关西经济界与中国副总理会谈 要求加快审批稀土出口并贷与熊猫",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%95%8C%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%89%AF%E6%80%BB%E7%90%86%E4%BC%9A%E8%B0%88-%E8%A6%81%E6%B1%82%E5%8A%A0%E5%BF%AB%E5%AE%A1%E6%89%B9%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%B9%B6%E8%B4%B7%E4%B8%8E%E7%86%8A%E7%8C%AB",
-      "pubDate": "2026-12-22T09:52:49+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "华盛顿吊销9名被控帮中国破坏美国利益的拉美人签证  北京称反对“无端指责中国和中国共产党”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%90%8A%E9%94%809%E5%90%8D%E8%A2%AB%E6%8E%A7%E5%B8%AE%E4%B8%AD%E5%9B%BD%E7%A0%B4%E5%9D%8F%E7%BE%8E%E5%9B%BD%E5%88%A9%E7%9B%8A%E7%9A%84%E6%8B%89%E7%BE%8E%E4%BA%BA%E7%AD%BE%E8%AF%81-%E5%8C%97%E4%BA%AC%E7%A7%B0%E5%8F%8D%E5%AF%B9-%E6%97%A0%E7%AB%AF%E6%8C%87%E8%B4%A3-%E4%B8%AD%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
-      "pubDate": "2026-12-22T09:38:54+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "伊朗指责美国空袭伊拉克 誓言展开报复",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E4%BC%8A%E6%9C%97%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%AA%93%E8%A8%80%E5%B1%95%E5%BC%80%E6%8A%A5%E5%A4%8D",
-      "pubDate": "2026-12-22T09:28:11+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "欧盟批评美国芯片出口新法 损害成员国自主权",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83",
-      "pubDate": "2026-12-22T09:20:15+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "美研究指西藏就业政策涉强制劳动 中方斥为谣言",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E7%BE%8E%E7%A0%94%E7%A9%B6%E7%A7%B0%E8%A5%BF%E8%97%8F%E5%B0%B1%E4%B8%9A%E6%94%BF%E7%AD%96%E6%B6%89%E5%BC%BA%E5%88%B6%E5%8A%B3%E5%8A%A8-%E4%B8%AD%E6%96%B9%E6%96%A5%E4%B8%BA%E8%B0%A3%E8%A8%80",
-      "pubDate": "2026-12-22T09:13:53+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "欧盟就中国乳制品关税向WTO提起申诉",
-      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261222-%E6%AC%A7%E7%9B%9F%E5%B0%B1%E4%B8%AD%E5%9B%BD%E4%B9%B3%E5%88%B6%E5%93%81%E5%85%B3%E7%A8%8E%E5%90%91wto%E6%8F%90%E8%B5%B7%E7%94%B3%E8%AF%89",
-      "pubDate": "2026-12-22T08:58:49+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "高龄黎智英 传由狱中转往医院照护",
-      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%AB%98%E9%BE%84%E9%BB%8E%E6%99%BA%E8%8B%B1-%E4%BC%A0%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%85%A7%E6%8A%A4",
-      "pubDate": "2026-12-22T07:33:43+00:00",
       "source": "法国国际广播电台"
     }
   ],
   "tech": [
     {
-      "title": "A Little Gift: Inboxctl",
-      "link": "https://xlii.space/eng/little-gift-inboxctl/",
-      "pubDate": "2026-12-22T10:27:33+00:00",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "link": "https://github.com/lone-lang/lone",
+      "pubDate": "2026-12-22T18:58:47+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
-      "link": "https://github.com/AdamBoulton/dacia-api",
-      "pubDate": "2026-12-22T10:00:21+00:00",
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "pubDate": "2026-12-22T18:36:05+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Astra Refuses to Write Code",
-      "link": "https://news.ycombinator.com/item?id=51004152",
-      "pubDate": "2026-12-22T09:46:26+00:00",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "link": "https://news.ycombinator.com/item?id=51010756",
+      "pubDate": "2026-12-22T18:13:58+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "pubDate": "2026-12-22T09:36:14+00:00",
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "pubDate": "2026-12-22T18:13:00+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "ASML Statement on Match Act",
-      "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-      "pubDate": "2026-12-22T07:36:41+00:00",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "pubDate": "2026-12-22T18:00:00+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "link": "https://news.ycombinator.com/item?id=51002983",
-      "pubDate": "2026-12-22T07:34:38+00:00",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "pubDate": "2026-12-22T17:56:45+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "pubDate": "2026-12-22T07:21:28+00:00",
+      "title": "Show HN: Walk through Apple's first office",
+      "link": "https://www.designshippers.com/apple/#walk",
+      "pubDate": "2026-12-22T17:47:17+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "pubDate": "2026-12-22T06:05:14+00:00",
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "link": "https://github.com/mr-karan/paraph",
+      "pubDate": "2026-12-22T17:33:23+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-      "pubDate": "2026-12-22T05:48:35+00:00",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "pubDate": "2026-12-22T17:21:32+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "link": "https://jason.today/radiance-sweeping-post",
-      "pubDate": "2026-12-22T04:53:09+00:00",
+      "title": "You probably want to train your own decision model",
+      "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "pubDate": "2026-12-22T16:53:20+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "link": "https://github.com/day50-dev/unrefuse",
-      "pubDate": "2026-12-22T03:39:25+00:00",
+      "title": "W3C Security incident of 19–20 December 2026",
+      "link": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "pubDate": "2026-12-22T16:23:26+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "A map of almost 40k places in the US that have been renamed",
-      "link": "https://www.beautifulpublicdata.com/places-renamed/",
-      "pubDate": "2026-12-22T02:39:45+00:00",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "pubDate": "2026-12-22T15:58:09+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
     {
-      "title": "马来西亚政局动荡 安华拒解散国会",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%94%BF%E5%B1%80%E5%8A%A8%E8%8D%A1-%E5%AE%89%E5%8D%8E%E6%8B%92%E8%A7%A3%E6%95%A3%E5%9B%BD%E4%BC%9A",
-      "pubDate": "2026-12-22T12:05:24+00:00",
+      "title": "俄罗斯揭幕一座纪念俄朝士兵的纪念碑",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E4%BF%84%E7%BD%97%E6%96%AF%E6%8F%AD%E5%B9%95%E4%B8%80%E5%BA%A7%E7%BA%AA%E5%BF%B5%E4%BF%84%E6%9C%9D%E5%A3%AB%E5%85%B5%E7%9A%84%E7%BA%AA%E5%BF%B5%E7%A2%91",
+      "pubDate": "2026-12-22T19:06:27+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261222-%E5%9B%BD%E4%BC%9A%E4%B8%8D%E5%86%8D%E5%AE%B9%E5%BF%8D%E7%99%BD%E5%AE%AB%E4%B8%8E%E5%8C%97%E4%BA%AC%E8%B0%88%E5%88%A4%E4%BB%A5%E8%8A%AF%E7%89%87%E4%B8%BA%E7%AD%B9%E7%A0%81%EF%BC%8C%E6%9B%BF%E5%AF%B9%E5%8D%8E-%E9%B9%B0%E6%B4%BE-%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E5%8A%9B",
-      "pubDate": "2026-12-22T10:16:37+00:00",
+      "title": "马拉多纳死亡案：六名被定罪的医护人员将提起上诉",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88-%E5%85%AD%E5%90%8D%E8%A2%AB%E5%AE%9A%E7%BD%AA%E7%9A%84%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E5%B0%86%E6%8F%90%E8%B5%B7%E4%B8%8A%E8%AF%89",
+      "pubDate": "2026-12-22T18:33:10+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "马克龙会晤黎巴嫩总统 聚集真主党与维和部署",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E9%A9%AC%E5%85%8B%E9%BE%99%E4%BC%9A%E6%99%A4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%80%BB%E7%BB%9F-%E8%81%9A%E9%9B%86%E7%9C%9F%E4%B8%BB%E5%85%9A%E4%B8%8E%E7%BB%B4%E5%92%8C%E9%83%A8%E7%BD%B2",
-      "pubDate": "2026-12-22T10:09:27+00:00",
+      "title": "未来的特朗普博物馆正收购红十字会总部大楼   民主党震惊",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E6%94%B6%E8%B4%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC-%E6%B0%91%E4%B8%BB%E5%85%9A%E9%9C%87%E6%83%8A",
+      "pubDate": "2026-12-22T17:41:22+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "特朗普首次会见以色列新总理 中东议题成焦点",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%A7%81%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86-%E4%B8%AD%E4%B8%9C%E8%AE%AE%E9%A2%98%E6%88%90%E7%84%A6%E7%82%B9",
-      "pubDate": "2026-12-22T10:03:03+00:00",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "pubDate": "2026-12-22T17:21:13+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A-%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2-%E6%8E%A8%E5%87%BA%E6%96%B0%E6%A8%A1%E5%9E%8B-%E7%A7%B0%E5%8F%AF%E9%80%82%E9%85%8D%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87",
+      "pubDate": "2026-12-22T17:03:19+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "DeepSeek擬向普通用户收费 网络安全议题持续受关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-deepseek%E9%A6%96%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%AE%E9%A2%98%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5",
-      "pubDate": "2026-12-22T09:53:45+00:00",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubDate": "2026-12-22T16:41:50+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "pubDate": "2026-12-22T16:36:21+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "法国2027年借债创新高 达3400亿欧元",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD2027%E5%B9%B4%E5%80%9F%E5%80%BA%E5%88%9B%E6%96%B0%E9%AB%98-%E8%BE%BE3400%E4%BA%BF%E6%AC%A7%E5%85%83",
+      "pubDate": "2026-12-22T16:09:40+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "日本关西经济界与中国副总理会谈 要求加快审批稀土出口并贷与熊猫",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%95%8C%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%89%AF%E6%80%BB%E7%90%86%E4%BC%9A%E8%B0%88-%E8%A6%81%E6%B1%82%E5%8A%A0%E5%BF%AB%E5%AE%A1%E6%89%B9%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%B9%B6%E8%B4%B7%E4%B8%8E%E7%86%8A%E7%8C%AB",
-      "pubDate": "2026-12-22T09:52:49+00:00",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "pubDate": "2026-12-22T15:45:15+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "pubDate": "2026-12-22T15:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "香港多家券商遭网络攻击 监管机构紧急示警",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%A6%99%E6%B8%AF%E5%A4%9A%E5%AE%B6%E5%88%B8%E5%95%86%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E7%9B%91%E7%AE%A1%E6%9C%BA%E6%9E%84%E7%B4%A7%E6%80%A5%E7%A4%BA%E8%AD%A6",
+      "pubDate": "2026-12-22T14:53:36+00:00",
       "source": "RFI经济"
     },
     {
-      "title": "华盛顿吊销9名被控帮中国破坏美国利益的拉美人签证  北京称反对“无端指责中国和中国共产党”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%90%8A%E9%94%809%E5%90%8D%E8%A2%AB%E6%8E%A7%E5%B8%AE%E4%B8%AD%E5%9B%BD%E7%A0%B4%E5%9D%8F%E7%BE%8E%E5%9B%BD%E5%88%A9%E7%9B%8A%E7%9A%84%E6%8B%89%E7%BE%8E%E4%BA%BA%E7%AD%BE%E8%AF%81-%E5%8C%97%E4%BA%AC%E7%A7%B0%E5%8F%8D%E5%AF%B9-%E6%97%A0%E7%AB%AF%E6%8C%87%E8%B4%A3-%E4%B8%AD%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
-      "pubDate": "2026-12-22T09:38:54+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "伊朗指责美国空袭伊拉克 誓言展开报复",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E4%BC%8A%E6%9C%97%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%AA%93%E8%A8%80%E5%B1%95%E5%BC%80%E6%8A%A5%E5%A4%8D",
-      "pubDate": "2026-12-22T09:28:11+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "欧盟批评美国芯片出口新法 损害成员国自主权",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83",
-      "pubDate": "2026-12-22T09:20:15+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "美研究指西藏就业政策涉强制劳动 中方斥为谣言",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E7%BE%8E%E7%A0%94%E7%A9%B6%E7%A7%B0%E8%A5%BF%E8%97%8F%E5%B0%B1%E4%B8%9A%E6%94%BF%E7%AD%96%E6%B6%89%E5%BC%BA%E5%88%B6%E5%8A%B3%E5%8A%A8-%E4%B8%AD%E6%96%B9%E6%96%A5%E4%B8%BA%E8%B0%A3%E8%A8%80",
-      "pubDate": "2026-12-22T09:13:53+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "欧盟就中国乳制品关税向WTO提起申诉",
-      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261222-%E6%AC%A7%E7%9B%9F%E5%B0%B1%E4%B8%AD%E5%9B%BD%E4%B9%B3%E5%88%B6%E5%93%81%E5%85%B3%E7%A8%8E%E5%90%91wto%E6%8F%90%E8%B5%B7%E7%94%B3%E8%AF%89",
-      "pubDate": "2026-12-22T08:58:49+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "高龄黎智英 传由狱中转往医院照护",
-      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%AB%98%E9%BE%84%E9%BB%8E%E6%99%BA%E8%8B%B1-%E4%BC%A0%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%85%A7%E6%8A%A4",
-      "pubDate": "2026-12-22T07:33:43+00:00",
+      "title": "法国缉毒创纪录 2025年查获可卡因84.3吨",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD%E7%BC%89%E6%AF%92%E5%88%9B%E7%BA%AA%E5%BD%95-%E5%8F%A4%E6%9F%AF%E7%A2%B1%E6%9F%A5%E8%8E%B784-3%E5%90%A8",
+      "pubDate": "2026-12-22T14:33:47+00:00",
       "source": "RFI经济"
     }
   ],
   "trending": [
     {
-      "title": "马来西亚政局动荡 安华拒解散国会",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%94%BF%E5%B1%80%E5%8A%A8%E8%8D%A1-%E5%AE%89%E5%8D%8E%E6%8B%92%E8%A7%A3%E6%95%A3%E5%9B%BD%E4%BC%9A",
-      "pubDate": "2026-12-22T12:05:24+00:00",
+      "title": "俄罗斯揭幕一座纪念俄朝士兵的纪念碑",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E4%BF%84%E7%BD%97%E6%96%AF%E6%8F%AD%E5%B9%95%E4%B8%80%E5%BA%A7%E7%BA%AA%E5%BF%B5%E4%BF%84%E6%9C%9D%E5%A3%AB%E5%85%B5%E7%9A%84%E7%BA%AA%E5%BF%B5%E7%A2%91",
+      "pubDate": "2026-12-22T19:06:27+00:00",
       "source": "法国国际广播电台"
     },
     {
-      "title": "A Little Gift: Inboxctl",
-      "link": "https://xlii.space/eng/little-gift-inboxctl/",
-      "pubDate": "2026-12-22T10:27:33+00:00",
+      "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "link": "https://github.com/lone-lang/lone",
+      "pubDate": "2026-12-22T18:58:47+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261222-%E5%9B%BD%E4%BC%9A%E4%B8%8D%E5%86%8D%E5%AE%B9%E5%BF%8D%E7%99%BD%E5%AE%AB%E4%B8%8E%E5%8C%97%E4%BA%AC%E8%B0%88%E5%88%A4%E4%BB%A5%E8%8A%AF%E7%89%87%E4%B8%BA%E7%AD%B9%E7%A0%81%EF%BC%8C%E6%9B%BF%E5%AF%B9%E5%8D%8E-%E9%B9%B0%E6%B4%BE-%E6%B3%A8%E5%85%A5%E6%96%B0%E5%8A%A8%E5%8A%9B",
-      "pubDate": "2026-12-22T10:16:37+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "马克龙会晤黎巴嫩总统 聚集真主党与维和部署",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E9%A9%AC%E5%85%8B%E9%BE%99%E4%BC%9A%E6%99%A4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E6%80%BB%E7%BB%9F-%E8%81%9A%E9%9B%86%E7%9C%9F%E4%B8%BB%E5%85%9A%E4%B8%8E%E7%BB%B4%E5%92%8C%E9%83%A8%E7%BD%B2",
-      "pubDate": "2026-12-22T10:09:27+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "特朗普首次会见以色列新总理 中东议题成焦点",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E7%89%B9%E6%9C%97%E6%99%AE%E9%A6%96%E6%AC%A1%E4%BC%9A%E8%A7%81%E4%BB%A5%E8%89%B2%E5%88%97%E6%96%B0%E6%80%BB%E7%90%86-%E4%B8%AD%E4%B8%9C%E8%AE%AE%E9%A2%98%E6%88%90%E7%84%A6%E7%82%B9",
-      "pubDate": "2026-12-22T10:03:03+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
-      "link": "https://github.com/AdamBoulton/dacia-api",
-      "pubDate": "2026-12-22T10:00:21+00:00",
+      "title": "Forgejo repo on Codeberg potentially compromised",
+      "link": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "pubDate": "2026-12-22T18:36:05+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "DeepSeek擬向普通用户收费 网络安全议题持续受关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-deepseek%E9%A6%96%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9-%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%AE%E9%A2%98%E6%8C%81%E7%BB%AD%E5%8F%91%E9%85%B5",
-      "pubDate": "2026-12-22T09:53:45+00:00",
+      "title": "马拉多纳死亡案：六名被定罪的医护人员将提起上诉",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E9%A9%AC%E6%8B%89%E5%A4%9A%E7%BA%B3%E6%AD%BB%E4%BA%A1%E6%A1%88-%E5%85%AD%E5%90%8D%E8%A2%AB%E5%AE%9A%E7%BD%AA%E7%9A%84%E5%8C%BB%E6%8A%A4%E4%BA%BA%E5%91%98%E5%B0%86%E6%8F%90%E8%B5%B7%E4%B8%8A%E8%AF%89",
+      "pubDate": "2026-12-22T18:33:10+00:00",
       "source": "法国国际广播电台"
     },
     {
-      "title": "日本关西经济界与中国副总理会谈 要求加快审批稀土出口并贷与熊猫",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%95%8C%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%89%AF%E6%80%BB%E7%90%86%E4%BC%9A%E8%B0%88-%E8%A6%81%E6%B1%82%E5%8A%A0%E5%BF%AB%E5%AE%A1%E6%89%B9%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%B9%B6%E8%B4%B7%E4%B8%8E%E7%86%8A%E7%8C%AB",
-      "pubDate": "2026-12-22T09:52:49+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Astra Refuses to Write Code",
-      "link": "https://news.ycombinator.com/item?id=51004152",
-      "pubDate": "2026-12-22T09:46:26+00:00",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "link": "https://news.ycombinator.com/item?id=51010756",
+      "pubDate": "2026-12-22T18:13:58+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "华盛顿吊销9名被控帮中国破坏美国利益的拉美人签证  北京称反对“无端指责中国和中国共产党”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%90%8A%E9%94%809%E5%90%8D%E8%A2%AB%E6%8E%A7%E5%B8%AE%E4%B8%AD%E5%9B%BD%E7%A0%B4%E5%9D%8F%E7%BE%8E%E5%9B%BD%E5%88%A9%E7%9B%8A%E7%9A%84%E6%8B%89%E7%BE%8E%E4%BA%BA%E7%AD%BE%E8%AF%81-%E5%8C%97%E4%BA%AC%E7%A7%B0%E5%8F%8D%E5%AF%B9-%E6%97%A0%E7%AB%AF%E6%8C%87%E8%B4%A3-%E4%B8%AD%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
-      "pubDate": "2026-12-22T09:38:54+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "pubDate": "2026-12-22T09:36:14+00:00",
+      "title": "Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments",
+      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "pubDate": "2026-12-22T18:13:00+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "伊朗指责美国空袭伊拉克 誓言展开报复",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261222-%E4%BC%8A%E6%9C%97%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E4%BC%8A%E6%8B%89%E5%85%8B-%E8%AA%93%E8%A8%80%E5%B1%95%E5%BC%80%E6%8A%A5%E5%A4%8D",
-      "pubDate": "2026-12-22T09:28:11+00:00",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "pubDate": "2026-12-22T18:00:00+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "pubDate": "2026-12-22T17:56:45+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Show HN: Walk through Apple's first office",
+      "link": "https://www.designshippers.com/apple/#walk",
+      "pubDate": "2026-12-22T17:47:17+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "未来的特朗普博物馆正收购红十字会总部大楼   民主党震惊",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E6%94%B6%E8%B4%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC-%E6%B0%91%E4%B8%BB%E5%85%9A%E9%9C%87%E6%83%8A",
+      "pubDate": "2026-12-22T17:41:22+00:00",
       "source": "法国国际广播电台"
+    },
+    {
+      "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+      "link": "https://github.com/mr-karan/paraph",
+      "pubDate": "2026-12-22T17:33:23+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "pubDate": "2026-12-22T17:21:32+00:00",
+      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-22T12:14:21.593198+00:00",
+  "generatedAt": "2026-12-22T19:42:34.033719+00:00",
   "sourceCount": 4
 }
