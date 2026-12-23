@@ -75,15 +75,63 @@
   ],
   "tech": [
     {
-      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-      "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-      "pubDate": "2026-12-22T23:19:13+00:00",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "pubDate": "2026-12-23T04:04:57+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Revisiting Windows NT circa April 1991",
-      "link": "https://www.pcjs.org/blog/2026/12/21/",
-      "pubDate": "2026-12-22T23:10:58+00:00",
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "pubDate": "2026-12-23T02:59:09+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "link": "https://news.ycombinator.com/item?id=51017485",
+      "pubDate": "2026-12-23T02:26:06+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pubDate": "2026-12-23T01:42:43+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "pubDate": "2026-12-23T01:28:56+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "pubDate": "2026-12-23T01:16:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "pubDate": "2026-12-23T00:28:03+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What made Bell Labs special? (2012) [pdf]",
+      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "pubDate": "2026-12-23T00:16:32+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A woman who mapped the moon",
+      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "pubDate": "2026-12-23T00:08:06+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I love you, William Morris",
+      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "pubDate": "2026-12-23T00:06:52+00:00",
       "source": "Hacker News"
     },
     {
@@ -96,54 +144,6 @@
       "title": "An update on OpenAI's approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update/",
       "pubDate": "2026-12-22T22:40:46+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "pubDate": "2026-12-22T22:36:08+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "link": "https://mistral.ai/pricing/",
-      "pubDate": "2026-12-22T22:02:33+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Post-Millennium Problems",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-      "pubDate": "2026-12-22T21:39:26+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "BOOX Picco",
-      "link": "https://shop.boox.com/products/picco",
-      "pubDate": "2026-12-22T21:37:04+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "pubDate": "2026-12-22T21:20:14+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "BookedOS: Community Driven Android E-Ink Experience",
-      "link": "https://bookedos.dev/",
-      "pubDate": "2026-12-22T21:10:59+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "AI is worse for the climate than previously known",
-      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "pubDate": "2026-12-22T21:02:33+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Blood – Programming Language",
-      "link": "https://github.com/anomalyco/blood",
-      "pubDate": "2026-12-22T20:37:35+00:00",
       "source": "Hacker News"
     }
   ],
@@ -223,15 +223,63 @@
   ],
   "trending": [
     {
-      "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-      "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-      "pubDate": "2026-12-22T23:19:13+00:00",
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "pubDate": "2026-12-23T04:04:57+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Revisiting Windows NT circa April 1991",
-      "link": "https://www.pcjs.org/blog/2026/12/21/",
-      "pubDate": "2026-12-22T23:10:58+00:00",
+      "title": "The bitter lesson is still upon us",
+      "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "pubDate": "2026-12-23T02:59:09+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "link": "https://news.ycombinator.com/item?id=51017485",
+      "pubDate": "2026-12-23T02:26:06+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pubDate": "2026-12-23T01:42:43+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "pubDate": "2026-12-23T01:28:56+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "pubDate": "2026-12-23T01:16:36+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "pubDate": "2026-12-23T00:28:03+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What made Bell Labs special? (2012) [pdf]",
+      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "pubDate": "2026-12-23T00:16:32+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "A woman who mapped the moon",
+      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "pubDate": "2026-12-23T00:08:06+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "I love you, William Morris",
+      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "pubDate": "2026-12-23T00:06:52+00:00",
       "source": "Hacker News"
     },
     {
@@ -245,56 +293,8 @@
       "link": "https://openai.com/index/openai-safety-cases-update/",
       "pubDate": "2026-12-22T22:40:46+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Forgejo source repository compromised by disgruntled contributor",
-      "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-      "pubDate": "2026-12-22T22:36:08+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "link": "https://mistral.ai/pricing/",
-      "pubDate": "2026-12-22T22:02:33+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Post-Millennium Problems",
-      "link": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-      "pubDate": "2026-12-22T21:39:26+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "BOOX Picco",
-      "link": "https://shop.boox.com/products/picco",
-      "pubDate": "2026-12-22T21:37:04+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Making AI represent knowledge more accurately using less space",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "pubDate": "2026-12-22T21:20:14+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "小博索纳罗被抄家",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E5%B0%8F%E5%8D%9A%E7%B4%A2%E7%BA%B3%E7%BD%97%E8%A2%AB%E6%8A%84%E5%AE%B6",
-      "pubDate": "2026-12-22T21:18:03+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "荷兰副首相：《MATCH法案》可能会扰乱全球供应链",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E8%8D%B7%E5%85%B0%E5%89%AF%E9%A6%96%E7%9B%B8-match%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%89%B0%E4%B9%B1%E5%85%A8%E7%90%83%E4%BE%9B%E5%BA%94%E9%93%BE",
-      "pubDate": "2026-12-22T21:15:51+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "pubDate": "2026-12-22T21:13:30+00:00",
-      "source": "TechCrunch"
     }
   ],
-  "generatedAt": "2026-12-22T23:59:49.816748+00:00",
+  "generatedAt": "2026-12-23T04:59:03.824868+00:00",
   "sourceCount": 4
 }
