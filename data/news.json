@@ -1,6 +1,30 @@
 {
   "world": [
     {
+      "title": "日本2027年度防卫费猛增 达历史最高水平",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "pubDate": "2026-12-25T09:07:13+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "圣诞玩具：中国依旧主导法国市场",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
+      "pubDate": "2026-12-25T08:40:27+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "九合一后全台湾地方版图重洗  22县市新任首长就职六都中四都易主",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E4%B9%9D%E5%90%88%E4%B8%80%E5%90%8E%E5%85%A8%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E7%89%88%E5%9B%BE%E9%87%8D%E6%B4%97-22%E5%8E%BF%E5%B8%82%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%BF%E5%B0%B1%E8%81%8C%E5%85%AD%E9%83%BD%E4%B8%AD%E5%9B%9B%E9%83%BD%E6%98%93%E4%B8%BB",
+      "pubDate": "2026-12-25T07:51:56+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E8%AF%84%E8%AE%BA-%E4%B8%AD%E7%BE%8E%E4%BC%91%E6%88%98%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4%E6%9C%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3-%E4%BA%A6%E6%9C%89%E5%88%A9%E4%B8%AD%E5%9B%BD%E5%8F%AC%E5%BC%80-21%E5%A4%A7-%E5%89%8D%E7%A8%B3%E7%BB%8F%E6%B5%8E",
+      "pubDate": "2026-12-25T07:41:51+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
       "title": "芯片管制新法案：“不会动用总统否决权”",
       "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
       "pubDate": "2026-12-24T21:20:18+00:00",
@@ -47,49 +71,61 @@
       "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD",
       "pubDate": "2026-12-24T20:59:34+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "两只“出生”于长春市的小企鹅刚满月",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88",
-      "pubDate": "2026-12-24T20:55:33+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
-      "pubDate": "2026-12-24T18:25:05+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "美国收紧移民退税资格 H-1B工作签证受影响",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261224-%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E9%80%80%E7%A8%8E%E8%B5%84%E6%A0%BC-h-1b%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%E5%8F%97%E5%BD%B1%E5%93%8D",
-      "pubDate": "2026-12-24T18:01:04+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "美国军事干预威胁之下的古巴",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261224-%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%A8%81%E8%83%81%E4%B9%8B%E4%B8%8B%E7%9A%84%E5%8F%A4%E5%B7%B4",
-      "pubDate": "2026-12-24T16:14:11+00:00",
-      "source": "法国国际广播电台"
     }
   ],
   "tech": [
     {
+      "title": "CollectWise (YC F24) Is Hiring",
+      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "pubDate": "2026-12-25T07:01:20+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/",
+      "pubDate": "2026-12-25T06:44:12+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Evenlab, a new color space",
+      "link": "https://meetevenlab.vercel.app/",
+      "pubDate": "2026-12-25T05:54:30+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "pubDate": "2026-12-25T05:34:38+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "pubDate": "2026-12-25T04:43:34+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "pubDate": "2026-12-25T03:05:17+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "pubDate": "2026-12-25T02:58:54+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "pubDate": "2026-12-25T02:49:27+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Meta's legal exposure for spammy ads isn't going away quickly",
       "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
       "pubDate": "2026-12-25T01:04:56+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "link": "https://github.com/ombrine/ombrine",
-      "pubDate": "2026-12-24T22:37:23+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "pubDate": "2026-12-24T21:58:46+00:00",
       "source": "Hacker News"
     },
     {
@@ -109,45 +145,33 @@
       "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "pubDate": "2026-12-24T19:48:05+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "An Ode to Header Files (2025)",
-      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "pubDate": "2026-12-24T18:33:57+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "link": "https://github.com/margelo/nitro-ui",
-      "pubDate": "2026-12-24T18:29:22+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The App Store and the end of software scarcity",
-      "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-      "pubDate": "2026-12-24T17:56:56+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-      "pubDate": "2026-12-24T17:05:01+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "pubDate": "2026-12-24T15:58:26+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "pubDate": "2026-12-24T15:42:51+00:00",
-      "source": "Hacker News"
     }
   ],
   "finance": [
+    {
+      "title": "日本2027年度防卫费猛增 达历史最高水平",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "pubDate": "2026-12-25T09:07:13+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "圣诞玩具：中国依旧主导法国市场",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
+      "pubDate": "2026-12-25T08:40:27+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "九合一后全台湾地方版图重洗  22县市新任首长就职六都中四都易主",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E4%B9%9D%E5%90%88%E4%B8%80%E5%90%8E%E5%85%A8%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E7%89%88%E5%9B%BE%E9%87%8D%E6%B4%97-22%E5%8E%BF%E5%B8%82%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%BF%E5%B0%B1%E8%81%8C%E5%85%AD%E9%83%BD%E4%B8%AD%E5%9B%9B%E9%83%BD%E6%98%93%E4%B8%BB",
+      "pubDate": "2026-12-25T07:51:56+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E8%AF%84%E8%AE%BA-%E4%B8%AD%E7%BE%8E%E4%BC%91%E6%88%98%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4%E6%9C%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3-%E4%BA%A6%E6%9C%89%E5%88%A9%E4%B8%AD%E5%9B%BD%E5%8F%AC%E5%BC%80-21%E5%A4%A7-%E5%89%8D%E7%A8%B3%E7%BB%8F%E6%B5%8E",
+      "pubDate": "2026-12-25T07:41:51+00:00",
+      "source": "RFI经济"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -194,107 +218,83 @@
       "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
       "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
       "pubDate": "2026-12-24T21:02:55+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "BHV玛黑百货：12月27日晚将永久关闭",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD",
-      "pubDate": "2026-12-24T20:59:34+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "两只“出生”于长春市的小企鹅刚满月",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88",
-      "pubDate": "2026-12-24T20:55:33+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
-      "pubDate": "2026-12-24T18:25:05+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "美国收紧移民退税资格 H-1B工作签证受影响",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261224-%E7%BE%8E%E5%9B%BD%E6%94%B6%E7%B4%A7%E7%A7%BB%E6%B0%91%E9%80%80%E7%A8%8E%E8%B5%84%E6%A0%BC-h-1b%E5%B7%A5%E4%BD%9C%E7%AD%BE%E8%AF%81%E5%8F%97%E5%BD%B1%E5%93%8D",
-      "pubDate": "2026-12-24T18:01:04+00:00",
       "source": "RFI经济"
     }
   ],
   "trending": [
     {
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "link": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-      "pubDate": "2026-12-25T01:04:56+00:00",
+      "title": "日本2027年度防卫费猛增 达历史最高水平",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "pubDate": "2026-12-25T09:07:13+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "圣诞玩具：中国依旧主导法国市场",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
+      "pubDate": "2026-12-25T08:40:27+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "九合一后全台湾地方版图重洗  22县市新任首长就职六都中四都易主",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E4%B9%9D%E5%90%88%E4%B8%80%E5%90%8E%E5%85%A8%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E7%89%88%E5%9B%BE%E9%87%8D%E6%B4%97-22%E5%8E%BF%E5%B8%82%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%BF%E5%B0%B1%E8%81%8C%E5%85%AD%E9%83%BD%E4%B8%AD%E5%9B%9B%E9%83%BD%E6%98%93%E4%B8%BB",
+      "pubDate": "2026-12-25T07:51:56+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E8%AF%84%E8%AE%BA-%E4%B8%AD%E7%BE%8E%E4%BC%91%E6%88%98%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4%E6%9C%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3-%E4%BA%A6%E6%9C%89%E5%88%A9%E4%B8%AD%E5%9B%BD%E5%8F%AC%E5%BC%80-21%E5%A4%A7-%E5%89%8D%E7%A8%B3%E7%BB%8F%E6%B5%8E",
+      "pubDate": "2026-12-25T07:41:51+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "CollectWise (YC F24) Is Hiring",
+      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "pubDate": "2026-12-25T07:01:20+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Ombrine – a web browser written from scratch in Go",
-      "link": "https://github.com/ombrine/ombrine",
-      "pubDate": "2026-12-24T22:37:23+00:00",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "link": "https://regolith-desktop.com/",
+      "pubDate": "2026-12-25T06:44:12+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pubDate": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "pubDate": "2026-12-24T21:58:46+00:00",
+      "title": "Evenlab, a new color space",
+      "link": "https://meetevenlab.vercel.app/",
+      "pubDate": "2026-12-25T05:54:30+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
-      "pubDate": "2026-12-24T21:42:31+00:00",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "pubDate": "2026-12-25T05:34:38+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "芯片管制新法案：“不会动用总统否决权”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
-      "pubDate": "2026-12-24T21:20:18+00:00",
-      "source": "法国国际广播电台"
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "pubDate": "2026-12-25T04:43:34+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "法总统大选日期提前一周惹怒梅朗雄",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E6%B3%95%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E6%97%A5%E6%9C%9F%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E6%83%B9%E6%80%92%E6%A2%85%E9%83%8E%E9%9B%84",
-      "pubDate": "2026-12-24T21:15:44+00:00",
-      "source": "法国国际广播电台"
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "pubDate": "2026-12-25T03:05:17+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "特朗普：古巴将会发生“非常壮观的事情”",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%86%E4%BC%9A%E5%8F%91%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AE%E8%A7%82%E7%9A%84%E4%BA%8B%E6%83%85",
-      "pubDate": "2026-12-24T21:11:53+00:00",
-      "source": "法国国际广播电台"
+      "title": "What's New in Ruby 4.1",
+      "link": "https://nithinbekal.com/posts/ruby-4-1/",
+      "pubDate": "2026-12-25T02:58:54+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "中国证实中美贸易休战延至明年7月",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88",
-      "pubDate": "2026-12-24T21:09:26+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "古巴担心美国可能进行军事干预",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
-      "pubDate": "2026-12-24T21:06:47+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "特朗普签农业法案让美乳酪外销   欧洲强烈不满",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
-      "pubDate": "2026-12-24T21:05:08+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
-      "pubDate": "2026-12-24T21:02:55+00:00",
-      "source": "法国国际广播电台"
+      "title": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "pubDate": "2026-12-25T02:49:27+00:00",
+      "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-25T02:49:57.307094+00:00",
+  "generatedAt": "2026-12-25T09:37:55.913136+00:00",
   "sourceCount": 4
 }
