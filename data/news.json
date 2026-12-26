@@ -75,21 +75,33 @@
   ],
   "tech": [
     {
+      "title": "You Are Not Google",
+      "link": "https://thiesen.dev/posts/you-are-not-google/",
+      "pubDate": "2026-12-26T05:10:08+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "link": "https://github.com/rysana-os/ftlc",
+      "pubDate": "2026-12-26T02:35:56+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "pubDate": "2026-12-26T01:53:14+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "pubDate": "2026-12-26T00:39:14+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Dolphin Progress Release 2612",
       "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "pubDate": "2026-12-26T00:37:41+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "pubDate": "2026-12-26T00:25:10+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Hardening Neural Networks for Space",
-      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "pubDate": "2026-12-26T00:19:57+00:00",
       "source": "Hacker News"
     },
     {
@@ -105,9 +117,9 @@
       "source": "Hacker News"
     },
     {
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "link": "https://heartofthelake.art/",
-      "pubDate": "2026-12-25T20:44:57+00:00",
+      "title": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "pubDate": "2026-12-25T21:29:57+00:00",
       "source": "Hacker News"
     },
     {
@@ -132,18 +144,6 @@
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "link": "https://news.ycombinator.com/item?id=51053147",
       "pubDate": "2026-12-25T19:53:20+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Hy4.1 Flash",
-      "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "pubDate": "2026-12-25T19:50:33+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "pubDate": "2026-12-25T18:32:19+00:00",
       "source": "Hacker News"
     }
   ],
@@ -223,21 +223,33 @@
   ],
   "trending": [
     {
+      "title": "You Are Not Google",
+      "link": "https://thiesen.dev/posts/you-are-not-google/",
+      "pubDate": "2026-12-26T05:10:08+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "FTLC is a _fast_ C and C++ compiler",
+      "link": "https://github.com/rysana-os/ftlc",
+      "pubDate": "2026-12-26T02:35:56+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "pubDate": "2026-12-26T01:53:14+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "pubDate": "2026-12-26T00:39:14+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Dolphin Progress Release 2612",
       "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "pubDate": "2026-12-26T00:37:41+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "link": "https://ytimesy.com/blog/bash-only",
-      "pubDate": "2026-12-26T00:25:10+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Hardening Neural Networks for Space",
-      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "pubDate": "2026-12-26T00:19:57+00:00",
       "source": "Hacker News"
     },
     {
@@ -281,20 +293,8 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%E4%B8%8B%E4%BB%8D%E5%85%81%E8%AE%B8%E4%B8%AD%E5%9B%BD%E8%88%B9%E5%8F%AA%E9%80%9A%E8%BF%87%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1",
       "pubDate": "2026-12-25T21:39:10+00:00",
       "source": "法国国际广播电台"
-    },
-    {
-      "title": "美国发布新版网络战略：引入私营企业、强化人工智能应用并聚焦中国",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261225-%E7%BE%8E%E5%9B%BD%E5%8F%91%E5%B8%83%E6%96%B0%E7%89%88%E7%BD%91%E7%BB%9C%E6%88%98%E7%95%A5-%E5%BC%95%E5%85%A5%E7%A7%81%E8%90%A5%E4%BC%81%E4%B8%9A-%E5%BC%BA%E5%8C%96%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8%E5%B9%B6%E8%81%9A%E7%84%A6%E4%B8%AD%E5%9B%BD",
-      "pubDate": "2026-12-25T21:35:40+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261225-%E8%8A%AC%E5%85%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E7%A7%B0%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E6%9C%BA%E6%B6%89%E5%AB%8C%E5%9C%A8%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%BD%93%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA",
-      "pubDate": "2026-12-25T21:31:13+00:00",
-      "source": "法国国际广播电台"
     }
   ],
-  "generatedAt": "2026-12-26T01:53:16.656366+00:00",
+  "generatedAt": "2026-12-26T07:54:32.789867+00:00",
   "sourceCount": 4
 }
