@@ -1,194 +1,85 @@
 {
-  "world": [
-    {
-      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
-      "pubDate": "2026-12-26T21:48:37+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-      "pubDate": "2026-12-26T21:31:36+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
-      "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
-      "pubDate": "2026-12-26T21:28:20+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
-      "pubDate": "2026-12-26T21:24:18+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
-      "pubDate": "2026-12-26T21:21:31+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
-      "pubDate": "2026-12-26T21:17:30+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
-      "pubDate": "2026-12-26T18:58:15+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "德国数字化部长警告在人工智能领域依赖美国和中国",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
-      "pubDate": "2026-12-26T18:56:18+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
-      "pubDate": "2026-12-26T18:39:14+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "乍得军方宣布其巡逻队遭圣战组织博科圣地袭击 56军人丧生",
-      "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E5%86%9B%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%80%BB%E9%98%9F%E9%81%AD%E5%9C%A3%E6%88%98%E7%BB%84%E7%BB%87%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E8%A2%AD%E5%87%BB-56%E5%86%9B%E4%BA%BA%E4%B8%A7%E7%94%9F",
-      "pubDate": "2026-12-26T16:23:56+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "巴黎东郊Pantin双婴被抛3楼窗外惨案震惊法国 嫌凶被正式立案调查",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261226-%E5%B7%B4%E9%BB%8E%E4%B8%9C%E9%83%8Apantin%E5%8F%8C%E5%A9%B4%E8%A2%AB%E6%8A%9B3%E6%A5%BC%E7%AA%97%E5%A4%96%E6%83%A8%E6%A1%88%E9%9C%87%E6%83%8A%E6%B3%95%E5%9B%BD-%E5%AB%8C%E5%87%B6%E8%A2%AB%E6%AD%A3%E5%BC%8F%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5",
-      "pubDate": "2026-12-26T15:45:22+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "中国游客在海参崴发视频称当地历史上是中国领土被俄法庭判罚款",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E5%9C%A8%E6%B5%B7%E5%8F%82%E5%B4%B4%E5%8F%91%E8%A7%86%E9%A2%91%E7%A7%B0%E5%BD%93%E5%9C%B0%E5%8E%86%E5%8F%B2%E4%B8%8A%E6%98%AF%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%9C%9F%E8%A2%AB%E4%BF%84%E6%B3%95%E5%BA%AD%E5%88%A4%E7%BD%9A%E6%AC%BE",
-      "pubDate": "2026-12-26T13:17:57+00:00",
-      "source": "法国国际广播电台"
-    }
-  ],
+  "world": [],
   "tech": [
     {
-      "title": "Nvidia GPUs and foundation models are obsolete",
-      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "pubDate": "2026-12-27T02:36:47+00:00",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser",
+      "link": "https://www.opensurgery.com",
+      "pubDate": "2026-12-27T09:53:54+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Is by humans, for humans and about humans – statement of purpose",
-      "link": "https://sic.pm/about/purpose/",
-      "pubDate": "2026-12-27T01:59:18+00:00",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "pubDate": "2026-12-27T09:16:39+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "pubDate": "2026-12-27T00:26:40+00:00",
+      "title": "Ask HN: Writing a Book",
+      "link": "https://news.ycombinator.com/item?id=51071910",
+      "pubDate": "2026-12-27T09:00:01+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "pubDate": "2026-12-26T23:19:56+00:00",
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "pubDate": "2026-12-27T06:48:48+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Reflections on Gandhi (1949)",
-      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "pubDate": "2026-12-26T21:38:21+00:00",
+      "title": "Stryker – What is mutation testing?",
+      "link": "https://stryker-mutator.io/docs/",
+      "pubDate": "2026-12-27T06:47:44+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "pubDate": "2026-12-26T21:18:28+00:00",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "pubDate": "2026-12-27T04:46:00+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "link": "https://ukpirateradio.co.uk/",
-      "pubDate": "2026-12-26T20:44:20+00:00",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "pubDate": "2026-12-27T04:36:46+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "C/C++: Faster Than Light Compiler",
-      "link": "https://rysana.com/ftlc",
-      "pubDate": "2026-12-26T20:23:20+00:00",
+      "title": "OSAI Defense",
+      "link": "https://osaidefense.org/",
+      "pubDate": "2026-12-27T04:16:32+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "pubDate": "2026-12-26T20:01:22+00:00",
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "pubDate": "2026-12-27T03:57:34+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "pubDate": "2026-12-26T17:35:31+00:00",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "pubDate": "2026-12-27T03:47:52+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "My blog does not have DNSSEC any more",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "pubDate": "2026-12-26T16:48:44+00:00",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "pubDate": "2026-12-27T02:28:47+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "pubDate": "2026-12-26T16:19:19+00:00",
+      "title": "State of Obsidian 2026",
+      "link": "https://obsidian.md/2026/",
+      "pubDate": "2026-12-26T21:54:54+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
     {
-      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
-      "pubDate": "2026-12-26T21:48:37+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-      "pubDate": "2026-12-26T21:31:36+00:00",
-      "source": "RFI经济"
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "pubDate": "2026-12-26T21:30:32+00:00",
       "source": "TechCrunch"
-    },
-    {
-      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
-      "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
-      "pubDate": "2026-12-26T21:28:20+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
-      "pubDate": "2026-12-26T21:24:18+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
-      "pubDate": "2026-12-26T21:21:31+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
-      "pubDate": "2026-12-26T21:17:30+00:00",
-      "source": "RFI经济"
     },
     {
       "title": "It’s a tough time for influencers",
@@ -197,104 +88,140 @@
       "source": "TechCrunch"
     },
     {
-      "title": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
-      "pubDate": "2026-12-26T18:58:15+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "德国数字化部长警告在人工智能领域依赖美国和中国",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
-      "pubDate": "2026-12-26T18:56:18+00:00",
-      "source": "RFI经济"
-    },
-    {
-      "title": "全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
-      "pubDate": "2026-12-26T18:39:14+00:00",
-      "source": "RFI经济"
-    },
-    {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "pubDate": "2026-12-26T18:25:12+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-26T16:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-26T15:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "pubDate": "2026-12-25T23:45:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pubDate": "2026-12-25T23:25:29+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "pubDate": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "pubDate": "2026-12-24T16:38:02+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "pubDate": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "pubDate": "2026-12-24T15:40:17+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "pubDate": "2026-12-24T15:00:00+00:00",
       "source": "TechCrunch"
     }
   ],
   "trending": [
     {
-      "title": "Nvidia GPUs and foundation models are obsolete",
-      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
-      "pubDate": "2026-12-27T02:36:47+00:00",
+      "title": "Show HN: OpenSurgery – practice surgery in your browser",
+      "link": "https://www.opensurgery.com",
+      "pubDate": "2026-12-27T09:53:54+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Is by humans, for humans and about humans – statement of purpose",
-      "link": "https://sic.pm/about/purpose/",
-      "pubDate": "2026-12-27T01:59:18+00:00",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "pubDate": "2026-12-27T09:16:39+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-      "pubDate": "2026-12-27T00:26:40+00:00",
+      "title": "Ask HN: Writing a Book",
+      "link": "https://news.ycombinator.com/item?id=51071910",
+      "pubDate": "2026-12-27T09:00:01+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "The Art of the Holzhausen",
-      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "pubDate": "2026-12-26T23:19:56+00:00",
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "pubDate": "2026-12-27T06:48:48+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
-      "pubDate": "2026-12-26T21:48:37+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Reflections on Gandhi (1949)",
-      "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-      "pubDate": "2026-12-26T21:38:21+00:00",
+      "title": "Stryker – What is mutation testing?",
+      "link": "https://stryker-mutator.io/docs/",
+      "pubDate": "2026-12-27T06:47:44+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-      "pubDate": "2026-12-26T21:31:36+00:00",
-      "source": "法国国际广播电台"
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "pubDate": "2026-12-27T04:46:00+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "pubDate": "2026-12-26T21:30:32+00:00",
-      "source": "TechCrunch"
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "pubDate": "2026-12-27T04:36:46+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
-      "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
-      "pubDate": "2026-12-26T21:28:20+00:00",
-      "source": "法国国际广播电台"
+      "title": "OSAI Defense",
+      "link": "https://osaidefense.org/",
+      "pubDate": "2026-12-27T04:16:32+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
-      "pubDate": "2026-12-26T21:24:18+00:00",
-      "source": "法国国际广播电台"
+      "title": "Dither is a programming language for creative coding",
+      "link": "https://dither-lang.netlify.app/",
+      "pubDate": "2026-12-27T03:57:34+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
-      "pubDate": "2026-12-26T21:21:31+00:00",
-      "source": "法国国际广播电台"
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "pubDate": "2026-12-27T03:47:52+00:00",
+      "source": "Hacker News"
     },
     {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "pubDate": "2026-12-26T21:18:28+00:00",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "pubDate": "2026-12-27T02:28:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "State of Obsidian 2026",
+      "link": "https://obsidian.md/2026/",
+      "pubDate": "2026-12-26T21:54:54+00:00",
       "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-27T03:04:42.811468+00:00",
-  "sourceCount": 4
+  "generatedAt": "2026-12-27T10:46:34.197968+00:00",
+  "sourceCount": 2
 }
