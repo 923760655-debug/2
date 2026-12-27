@@ -1,10 +1,137 @@
 {
-  "world": [],
+  "world": [
+    {
+      "title": "真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261227-%E7%9C%9F%E4%B8%BB%E5%85%9A%E8%AF%81%E5%AE%9E%E5%85%B6%E5%8F%82%E8%B0%8B%E9%95%BF%E5%91%A8%E5%85%AD%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F-%E8%AA%93%E8%A8%80%E7%BB%A7%E7%BB%AD%E5%AF%B9%E6%8A%97",
+      "pubDate": "2026-12-27T15:58:34+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E6%95%B0%E5%8D%83%E7%A4%BA%E5%A8%81%E8%80%85%E6%8A%97%E8%AE%AE%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%9A%84%E6%96%B0%E6%94%BF%E5%BA%9C-%E4%B8%8E%E8%AD%A6%E6%96%B9%E5%8F%91%E7%94%9F%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
+      "pubDate": "2026-12-27T15:32:03+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "卢秀燕展开「听台湾之旅」启动2028总统大选布局 强调唯有在野蓝白整合才有机会",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261227-%E5%8D%A2%E7%A7%80%E7%87%95%E5%B1%95%E5%BC%80-%E5%90%AC%E5%8F%B0%E6%B9%BE%E4%B9%8B%E6%97%85-%E5%90%AF%E5%8A%A82028%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%B8%83%E5%B1%80-%E5%BC%BA%E8%B0%83%E5%94%AF%E6%9C%89%E5%9C%A8%E9%87%8E%E8%93%9D%E7%99%BD%E6%95%B4%E5%90%88%E6%89%8D%E6%9C%89%E6%9C%BA%E4%BC%9A",
+      "pubDate": "2026-12-27T14:23:30+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "民调：76%菲律宾人支持与美合作维护海域安全",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E6%B0%91%E8%B0%83-76-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E4%BA%BA%E6%94%AF%E6%8C%81%E4%B8%8E%E7%BE%8E%E5%90%88%E4%BD%9C%E7%BB%B4%E6%8A%A4%E6%B5%B7%E5%9F%9F%E5%AE%89%E5%85%A8",
+      "pubDate": "2026-12-27T14:14:10+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "中国消费为什么难以提振？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261227-%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E4%BB%A5%E6%8F%90%E6%8C%AF",
+      "pubDate": "2026-12-27T14:04:11+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "特朗普考虑对古巴采取军事行动：加勒比海局势是否正在走向冲突？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E5%86%B2%E7%AA%81",
+      "pubDate": "2026-12-27T13:09:31+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "巴黎标志性百货商店BHV在营业170年后永久关门",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E5%B7%B4%E9%BB%8E%E6%A0%87%E5%BF%97%E6%80%A7%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97bhv%E5%9C%A8%E8%90%A5%E4%B8%9A170%E5%B9%B4%E5%90%8E%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%A8",
+      "pubDate": "2026-12-27T12:55:18+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "塞尔维亚总统选举：民主转型成为核心议题",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261227-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE-%E6%B0%91%E4%B8%BB%E8%BD%AC%E5%9E%8B%E6%88%90%E4%B8%BA%E6%A0%B8%E5%BF%83%E8%AE%AE%E9%A2%98",
+      "pubDate": "2026-12-27T09:55:47+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "东京举行要求释放被俄罗斯扣押的日本记者集会",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E4%B8%9C%E4%BA%AC%E4%B8%BE%E8%A1%8C%E8%A6%81%E6%B1%82%E9%87%8A%E6%94%BE%E8%A2%AB%E4%BF%84%E7%BD%97%E6%96%AF%E6%89%A3%E6%8A%BC%E7%9A%84%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85%E9%9B%86%E4%BC%9A",
+      "pubDate": "2026-12-27T09:17:05+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "中国50多家第三方支付机构遭黑客AI入侵，有企业损失数百万元",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261227-%E4%B8%AD%E5%9B%BD50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%BB%91%E5%AE%A2ai%E5%85%A5%E4%BE%B5%EF%BC%8C%E6%9C%89%E4%BC%81%E4%B8%9A%E6%8D%9F%E5%A4%B1%E6%95%B0%E7%99%BE%E4%B8%87%E5%85%83",
+      "pubDate": "2026-12-27T09:08:04+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
+      "pubDate": "2026-12-26T21:48:37+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "pubDate": "2026-12-26T21:31:36+00:00",
+      "source": "法国国际广播电台"
+    }
+  ],
   "tech": [
     {
-      "title": "Show HN: OpenSurgery – practice surgery in your browser",
-      "link": "https://www.opensurgery.com",
-      "pubDate": "2026-12-27T09:53:54+00:00",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "pubDate": "2026-12-27T15:05:27+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "pubDate": "2026-12-27T15:02:38+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "2026-12-27T15:01:07+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "pubDate": "2026-12-27T13:45:12+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "pubDate": "2026-12-27T13:29:24+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "link": "https://news.ycombinator.com/item?id=51073273",
+      "pubDate": "2026-12-27T12:48:39+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "pubDate": "2026-12-27T11:10:56+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "pubDate": "2026-12-27T10:48:46+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "pubDate": "2026-12-27T10:13:54+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "pubDate": "2026-12-27T10:10:21+00:00",
       "source": "Hacker News"
     },
     {
@@ -14,214 +141,160 @@
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Writing a Book",
-      "link": "https://news.ycombinator.com/item?id=51071910",
-      "pubDate": "2026-12-27T09:00:01+00:00",
-      "source": "Hacker News"
-    },
-    {
       "title": "Dav1d 1.6.0 Concorde",
       "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "pubDate": "2026-12-27T06:48:48+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Stryker – What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "pubDate": "2026-12-27T06:47:44+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "pubDate": "2026-12-27T04:46:00+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "pubDate": "2026-12-27T04:36:46+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "OSAI Defense",
-      "link": "https://osaidefense.org/",
-      "pubDate": "2026-12-27T04:16:32+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "link": "https://dither-lang.netlify.app/",
-      "pubDate": "2026-12-27T03:57:34+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "pubDate": "2026-12-27T03:47:52+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "pubDate": "2026-12-27T02:28:47+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "State of Obsidian 2026",
-      "link": "https://obsidian.md/2026/",
-      "pubDate": "2026-12-26T21:54:54+00:00",
       "source": "Hacker News"
     }
   ],
   "finance": [
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "pubDate": "2026-12-26T21:30:32+00:00",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "pubDate": "2026-12-27T17:00:00+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "It’s a tough time for influencers",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "pubDate": "2026-12-26T20:56:38+00:00",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-27T16:00:00+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "pubDate": "2026-12-26T18:25:12+00:00",
+      "title": "真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261227-%E7%9C%9F%E4%B8%BB%E5%85%9A%E8%AF%81%E5%AE%9E%E5%85%B6%E5%8F%82%E8%B0%8B%E9%95%BF%E5%91%A8%E5%85%AD%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F-%E8%AA%93%E8%A8%80%E7%BB%A7%E7%BB%AD%E5%AF%B9%E6%8A%97",
+      "pubDate": "2026-12-27T15:58:34+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E6%95%B0%E5%8D%83%E7%A4%BA%E5%A8%81%E8%80%85%E6%8A%97%E8%AE%AE%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%9A%84%E6%96%B0%E6%94%BF%E5%BA%9C-%E4%B8%8E%E8%AD%A6%E6%96%B9%E5%8F%91%E7%94%9F%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
+      "pubDate": "2026-12-27T15:32:03+00:00",
+      "source": "RFI经济"
+    },
+    {
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-27T15:00:00+00:00",
       "source": "TechCrunch"
     },
     {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "pubDate": "2026-12-26T16:00:00+00:00",
-      "source": "TechCrunch"
+      "title": "卢秀燕展开「听台湾之旅」启动2028总统大选布局 强调唯有在野蓝白整合才有机会",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261227-%E5%8D%A2%E7%A7%80%E7%87%95%E5%B1%95%E5%BC%80-%E5%90%AC%E5%8F%B0%E6%B9%BE%E4%B9%8B%E6%97%85-%E5%90%AF%E5%8A%A82028%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%B8%83%E5%B1%80-%E5%BC%BA%E8%B0%83%E5%94%AF%E6%9C%89%E5%9C%A8%E9%87%8E%E8%93%9D%E7%99%BD%E6%95%B4%E5%90%88%E6%89%8D%E6%9C%89%E6%9C%BA%E4%BC%9A",
+      "pubDate": "2026-12-27T14:23:30+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "pubDate": "2026-12-26T15:00:00+00:00",
-      "source": "TechCrunch"
+      "title": "民调：76%菲律宾人支持与美合作维护海域安全",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E6%B0%91%E8%B0%83-76-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E4%BA%BA%E6%94%AF%E6%8C%81%E4%B8%8E%E7%BE%8E%E5%90%88%E4%BD%9C%E7%BB%B4%E6%8A%A4%E6%B5%B7%E5%9F%9F%E5%AE%89%E5%85%A8",
+      "pubDate": "2026-12-27T14:14:10+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "A look back at the European unicorns of 2026",
-      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "pubDate": "2026-12-25T23:45:00+00:00",
-      "source": "TechCrunch"
+      "title": "中国消费为什么难以提振？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261227-%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E4%BB%A5%E6%8F%90%E6%8C%AF",
+      "pubDate": "2026-12-27T14:04:11+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "pubDate": "2026-12-25T23:25:29+00:00",
-      "source": "TechCrunch"
+      "title": "特朗普考虑对古巴采取军事行动：加勒比海局势是否正在走向冲突？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E5%86%B2%E7%AA%81",
+      "pubDate": "2026-12-27T13:09:31+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pubDate": "2026-12-24T22:32:42+00:00",
-      "source": "TechCrunch"
+      "title": "巴黎标志性百货商店BHV在营业170年后永久关门",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261227-%E5%B7%B4%E9%BB%8E%E6%A0%87%E5%BF%97%E6%80%A7%E7%99%BE%E8%B4%A7%E5%95%86%E5%BA%97bhv%E5%9C%A8%E8%90%A5%E4%B8%9A170%E5%B9%B4%E5%90%8E%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%A8",
+      "pubDate": "2026-12-27T12:55:18+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "pubDate": "2026-12-24T16:38:02+00:00",
-      "source": "TechCrunch"
+      "title": "塞尔维亚总统选举：民主转型成为核心议题",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261227-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE-%E6%B0%91%E4%B8%BB%E8%BD%AC%E5%9E%8B%E6%88%90%E4%B8%BA%E6%A0%B8%E5%BF%83%E8%AE%AE%E9%A2%98",
+      "pubDate": "2026-12-27T09:55:47+00:00",
+      "source": "RFI经济"
     },
     {
-      "title": "Why tech made us feel insane this year",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "pubDate": "2026-12-24T16:01:28+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "pubDate": "2026-12-24T15:40:17+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "pubDate": "2026-12-24T15:00:00+00:00",
-      "source": "TechCrunch"
+      "title": "东京举行要求释放被俄罗斯扣押的日本记者集会",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E4%B8%9C%E4%BA%AC%E4%B8%BE%E8%A1%8C%E8%A6%81%E6%B1%82%E9%87%8A%E6%94%BE%E8%A2%AB%E4%BF%84%E7%BD%97%E6%96%AF%E6%89%A3%E6%8A%BC%E7%9A%84%E6%97%A5%E6%9C%AC%E8%AE%B0%E8%80%85%E9%9B%86%E4%BC%9A",
+      "pubDate": "2026-12-27T09:17:05+00:00",
+      "source": "RFI经济"
     }
   ],
   "trending": [
     {
-      "title": "Show HN: OpenSurgery – practice surgery in your browser",
-      "link": "https://www.opensurgery.com",
-      "pubDate": "2026-12-27T09:53:54+00:00",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "pubDate": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-27T16:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261227-%E7%9C%9F%E4%B8%BB%E5%85%9A%E8%AF%81%E5%AE%9E%E5%85%B6%E5%8F%82%E8%B0%8B%E9%95%BF%E5%91%A8%E5%85%AD%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F-%E8%AA%93%E8%A8%80%E7%BB%A7%E7%BB%AD%E5%AF%B9%E6%8A%97",
+      "pubDate": "2026-12-27T15:58:34+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E6%95%B0%E5%8D%83%E7%A4%BA%E5%A8%81%E8%80%85%E6%8A%97%E8%AE%AE%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%9A%84%E6%96%B0%E6%94%BF%E5%BA%9C-%E4%B8%8E%E8%AD%A6%E6%96%B9%E5%8F%91%E7%94%9F%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
+      "pubDate": "2026-12-27T15:32:03+00:00",
+      "source": "法国国际广播电台"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "pubDate": "2026-12-27T15:05:27+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "pubDate": "2026-12-27T09:16:39+00:00",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "pubDate": "2026-12-27T15:02:38+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Ask HN: Writing a Book",
-      "link": "https://news.ycombinator.com/item?id=51071910",
-      "pubDate": "2026-12-27T09:00:01+00:00",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "2026-12-27T15:01:07+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "pubDate": "2026-12-27T06:48:48+00:00",
-      "source": "Hacker News"
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "pubDate": "2026-12-27T15:00:00+00:00",
+      "source": "TechCrunch"
     },
     {
-      "title": "Stryker – What is mutation testing?",
-      "link": "https://stryker-mutator.io/docs/",
-      "pubDate": "2026-12-27T06:47:44+00:00",
-      "source": "Hacker News"
+      "title": "卢秀燕展开「听台湾之旅」启动2028总统大选布局 强调唯有在野蓝白整合才有机会",
+      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261227-%E5%8D%A2%E7%A7%80%E7%87%95%E5%B1%95%E5%BC%80-%E5%90%AC%E5%8F%B0%E6%B9%BE%E4%B9%8B%E6%97%85-%E5%90%AF%E5%8A%A82028%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%B8%83%E5%B1%80-%E5%BC%BA%E8%B0%83%E5%94%AF%E6%9C%89%E5%9C%A8%E9%87%8E%E8%93%9D%E7%99%BD%E6%95%B4%E5%90%88%E6%89%8D%E6%9C%89%E6%9C%BA%E4%BC%9A",
+      "pubDate": "2026-12-27T14:23:30+00:00",
+      "source": "法国国际广播电台"
     },
     {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "pubDate": "2026-12-27T04:46:00+00:00",
-      "source": "Hacker News"
+      "title": "民调：76%菲律宾人支持与美合作维护海域安全",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E6%B0%91%E8%B0%83-76-%E8%8F%B2%E5%BE%8B%E5%AE%BE%E4%BA%BA%E6%94%AF%E6%8C%81%E4%B8%8E%E7%BE%8E%E5%90%88%E4%BD%9C%E7%BB%B4%E6%8A%A4%E6%B5%B7%E5%9F%9F%E5%AE%89%E5%85%A8",
+      "pubDate": "2026-12-27T14:14:10+00:00",
+      "source": "法国国际广播电台"
     },
     {
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "pubDate": "2026-12-27T04:36:46+00:00",
-      "source": "Hacker News"
+      "title": "中国消费为什么难以提振？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261227-%E4%B8%AD%E5%9B%BD%E6%B6%88%E8%B4%B9%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E4%BB%A5%E6%8F%90%E6%8C%AF",
+      "pubDate": "2026-12-27T14:04:11+00:00",
+      "source": "法国国际广播电台"
     },
     {
-      "title": "OSAI Defense",
-      "link": "https://osaidefense.org/",
-      "pubDate": "2026-12-27T04:16:32+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Dither is a programming language for creative coding",
-      "link": "https://dither-lang.netlify.app/",
-      "pubDate": "2026-12-27T03:57:34+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "pubDate": "2026-12-27T03:47:52+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-      "pubDate": "2026-12-27T02:28:47+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "State of Obsidian 2026",
-      "link": "https://obsidian.md/2026/",
-      "pubDate": "2026-12-26T21:54:54+00:00",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "pubDate": "2026-12-27T13:45:12+00:00",
       "source": "Hacker News"
     }
   ],
-  "generatedAt": "2026-12-27T10:46:34.197968+00:00",
-  "sourceCount": 2
+  "generatedAt": "2026-12-27T17:09:39.370295+00:00",
+  "sourceCount": 4
 }
