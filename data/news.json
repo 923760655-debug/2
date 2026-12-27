@@ -75,27 +75,39 @@
   ],
   "tech": [
     {
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "pubDate": "2026-12-27T02:36:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Is by humans, for humans and about humans – statement of purpose",
+      "link": "https://sic.pm/about/purpose/",
+      "pubDate": "2026-12-27T01:59:18+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "pubDate": "2026-12-27T00:26:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "pubDate": "2026-12-26T23:19:56+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Reflections on Gandhi (1949)",
       "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
       "pubDate": "2026-12-26T21:38:21+00:00",
       "source": "Hacker News"
     },
     {
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "pubDate": "2026-12-26T21:18:28+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Embrace the suck",
-      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-      "pubDate": "2026-12-26T21:16:53+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "link": "https://github.com/RavenscarAI/WholeChip",
-      "pubDate": "2026-12-26T21:03:07+00:00",
       "source": "Hacker News"
     },
     {
@@ -108,6 +120,12 @@
       "title": "C/C++: Faster Than Light Compiler",
       "link": "https://rysana.com/ftlc",
       "pubDate": "2026-12-26T20:23:20+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "pubDate": "2026-12-26T20:01:22+00:00",
       "source": "Hacker News"
     },
     {
@@ -126,24 +144,6 @@
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "pubDate": "2026-12-26T16:19:19+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "pubDate": "2026-12-26T15:33:02+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "link": "https://news.ycombinator.com/item?id=51061881",
-      "pubDate": "2026-12-26T15:10:46+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "pubDate": "2026-12-26T14:51:39+00:00",
       "source": "Hacker News"
     }
   ],
@@ -223,6 +223,30 @@
   ],
   "trending": [
     {
+      "title": "Nvidia GPUs and foundation models are obsolete",
+      "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+      "pubDate": "2026-12-27T02:36:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Is by humans, for humans and about humans – statement of purpose",
+      "link": "https://sic.pm/about/purpose/",
+      "pubDate": "2026-12-27T01:59:18+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "link": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "pubDate": "2026-12-27T00:26:40+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "The Art of the Holzhausen",
+      "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "pubDate": "2026-12-26T23:19:56+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
       "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
       "pubDate": "2026-12-26T21:48:37+00:00",
@@ -265,36 +289,12 @@
       "source": "法国国际广播电台"
     },
     {
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "pubDate": "2026-12-26T21:18:28+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
-      "pubDate": "2026-12-26T21:17:30+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Embrace the suck",
-      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
-      "pubDate": "2026-12-26T21:16:53+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-      "link": "https://github.com/RavenscarAI/WholeChip",
-      "pubDate": "2026-12-26T21:03:07+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "It’s a tough time for influencers",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "pubDate": "2026-12-26T20:56:38+00:00",
-      "source": "TechCrunch"
     }
   ],
-  "generatedAt": "2026-12-26T23:11:36.618308+00:00",
+  "generatedAt": "2026-12-27T03:04:42.811468+00:00",
   "sourceCount": 4
 }
