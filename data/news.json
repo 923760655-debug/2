@@ -75,6 +75,48 @@
   ],
   "tech": [
     {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "pubDate": "2027-01-02T05:49:21+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "pubDate": "2027-01-02T04:43:15+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "pubDate": "2027-01-02T04:13:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "pubDate": "2027-01-02T02:42:33+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "pubDate": "2027-01-02T01:59:26+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pubDate": "2027-01-02T01:14:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "pubDate": "2027-01-02T00:52:42+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Outperforming Rust's HashMap with 300 Lines of C",
       "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "pubDate": "2027-01-01T23:40:58+00:00",
@@ -102,48 +144,6 @@
       "title": "Detecting speech without AI in just 18 KiB of C",
       "link": "https://arxiv.org/abs/2612.49265",
       "pubDate": "2027-01-01T20:54:03+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-      "pubDate": "2027-01-01T20:14:16+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Fil-C's Legacy Capability Models",
-      "link": "https://fil-c.org/legacy_capability_models",
-      "pubDate": "2027-01-01T20:03:12+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "2026 Letter",
-      "link": "https://danwang.co/2026-letter/",
-      "pubDate": "2027-01-01T18:57:19+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "link": "https://news.ycombinator.com/item?id=51150413",
-      "pubDate": "2027-01-01T18:48:35+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Ask HN: Print magazines worth supporting?",
-      "link": "https://news.ycombinator.com/item?id=51149801",
-      "pubDate": "2027-01-01T18:06:48+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "TRELLIS.3",
-      "link": "https://microsoft.github.io/TRELLIS.3/",
-      "pubDate": "2027-01-01T17:06:58+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "link": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "pubDate": "2027-01-01T16:58:18+00:00",
       "source": "Hacker News"
     }
   ],
@@ -223,6 +223,48 @@
   ],
   "trending": [
     {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "pubDate": "2027-01-02T05:49:21+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "link": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "pubDate": "2027-01-02T04:43:15+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "link": "https://ghost.hack.build",
+      "pubDate": "2027-01-02T04:13:42+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "pubDate": "2027-01-02T02:42:33+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "pubDate": "2027-01-02T01:59:26+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pubDate": "2027-01-02T01:14:47+00:00",
+      "source": "Hacker News"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "link": "https://openaudible.org/",
+      "pubDate": "2027-01-02T00:52:42+00:00",
+      "source": "Hacker News"
+    },
+    {
       "title": "Outperforming Rust's HashMap with 300 Lines of C",
       "link": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
       "pubDate": "2027-01-01T23:40:58+00:00",
@@ -251,50 +293,8 @@
       "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
       "pubDate": "2027-01-01T22:25:11+00:00",
       "source": "Hacker News"
-    },
-    {
-      "title": "Weirdstuff Warehouse Reopens",
-      "link": "https://weirdstuff.com/",
-      "pubDate": "2027-01-01T22:17:40+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "罗马教宗新年元旦弥撒和他对人工智能的立场",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20270101-%E7%BD%97%E9%A9%AC%E6%95%99%E5%AE%97%E6%96%B0%E5%B9%B4%E5%85%83%E6%97%A6%E5%BC%A5%E6%92%92%E5%92%8C%E4%BB%96%E5%AF%B9%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E7%AB%8B%E5%9C%BA",
-      "pubDate": "2027-01-01T21:50:01+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
-      "link": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20270101-%E4%B8%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E7%8C%AA%E7%98%9F%E4%BC%A0%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E6%B9%BE%E7%A6%81%E7%94%A8%E5%8E%A8%E9%A6%80%E5%85%BB%E7%8C%AA",
-      "pubDate": "2027-01-01T21:46:32+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "link": "https://www.heliosinc.ai/engineer",
-      "pubDate": "2027-01-01T21:00:50+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "pubDate": "2027-01-01T20:54:03+00:00",
-      "source": "Hacker News"
-    },
-    {
-      "title": "巴黎警方下令：新年开学期间禁止在部分高中和大学附近举行未经申报的集会",
-      "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%B7%B4%E9%BB%8E%E8%AD%A6%E6%96%B9%E4%B8%8B%E4%BB%A4-%E6%96%B0%E5%B9%B4%E5%BC%80%E5%AD%A6%E6%9C%9F%E9%97%B4%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%83%A8%E5%88%86%E9%AB%98%E4%B8%AD%E5%92%8C%E5%A4%A7%E5%AD%A6%E9%99%84%E8%BF%91%E4%B8%BE%E8%A1%8C%E6%9C%AA%E7%BB%8F%E7%94%B3%E6%8A%A5%E7%9A%84%E9%9B%86%E4%BC%9A",
-      "pubDate": "2027-01-01T20:32:33+00:00",
-      "source": "法国国际广播电台"
-    },
-    {
-      "title": "电车热销推动法国汽车市场2026年恢复增长，中国品牌表现亮眼",
-      "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E7%94%B5%E8%BD%A6%E7%83%AD%E9%94%80%E6%8E%A8%E5%8A%A8%E6%B3%95%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B8%82%E5%9C%BA2026%E5%B9%B4%E6%81%A2%E5%A4%8D%E5%A2%9E%E9%95%BF%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%93%81%E7%89%8C%E8%A1%A8%E7%8E%B0%E4%BA%AE%E7%9C%BC",
-      "pubDate": "2027-01-01T20:32:25+00:00",
-      "source": "法国国际广播电台"
     }
   ],
-  "generatedAt": "2027-01-02T00:20:23.103501+00:00",
+  "generatedAt": "2027-01-02T07:18:36.622267+00:00",
   "sourceCount": 4
 }
